@@ -29,4 +29,6 @@ Em Paulista, o cenário é o mesmo: Maria Farinha (em frente ao Cabanga Iate Clu
 
 Quer entender a discussão sobre o acesso a Mangue Seco? A gente explicou tudo aqui: igarassuordinario.github.io/m/313
 
+Quer ver com os próprios olhos? O boletim completo da CPRH está aqui embaixo, e dá pra baixar o PDF original: igarassuordinario.github.io/materias/399/cprh-informativo-48-2026.pdf
+
 *Fonte: CPRH, Informativos 47 e 48/2026 (boletim de balneabilidade), divulgados pelo perfil Recife Clima.*

@@ -1,0 +1,17 @@
+{
+  "selo": "Documento oficial",
+  "titulo": "O boletim da *CPRH*",
+  "fotos": [
+    {
+      "arquivo": "cprh-informativo-48-litoral-norte.jpg",
+      "alt": "Recorte da tabela do Informativo 48/2026 da CPRH com os pontos de Itamaracá, Igarassu e Paulista; a linha de Mangue Seco, em Igarassu, aparece destacada em verde como Própria, e as três de Itamaracá cercadas em vermelho como Impróprias",
+      "legenda": "Recorte do Informativo 48/2026: Praia do Capitão (Mangue Seco), em Igarassu, própria; os três pontos de Itamaracá e os de Paulista, impróprios. Os destaques em verde e vermelho são do Igarassu Ordinário."
+    },
+    {
+      "arquivo": "cprh-informativo-48-pagina-1.jpg",
+      "alt": "Primeira página do Informativo da Balneabilidade das Praias de Pernambuco nº 48/2026, da CPRH, com a tabela dos 27 pontos monitorados",
+      "legenda": "Página 1 do Informativo 48/2026 da CPRH, com os 27 pontos monitorados em Pernambuco, válido de 27/11 a 3/12/2026."
+    }
+  ],
+  "credito": "Fonte: CPRH, Informativo da Balneabilidade das Praias de Pernambuco nº 48/2026, de 26/11/2026."
+}
