@@ -1,4 +1,4 @@
-*Por Igarassu Ordinário*
+*Por Igarassu Ordinário · Atualizada na terça (1º) à noite*
 
 Um homem de 31 anos, identificado como **Roberval Júnior**, conhecido como **Potão**, foi morto a tiros na noite desta segunda-feira (30), na comunidade de **Saramandaia**, em Igarassu. A **Polícia Civil** iniciou diligências para localizar o principal suspeito, segundo o portal Cardinot.
 
@@ -9,6 +9,17 @@ Um homem de 31 anos, identificado como **Roberval Júnior**, conhecido como **Po
 - A área foi isolada e o Instituto de Criminalística fez a perícia. O corpo foi levado ao IML do Recife.
 - A Polícia Civil iniciou diligências para localizar o principal suspeito e esclarecer como o crime aconteceu. Até as últimas informações, não havia confirmação de prisão.
 - Segundo o Cardinot, a hipótese inicial é de uma desavença ligada ao antigo relacionamento da vítima, o que ainda deverá ser confirmado pela investigação.
+
+## O que diz *a família*
+
+A mãe de Roberval Júnior pede justiça pela morte do filho, segundo o perfil Igarassu no Ar. De acordo com o relato de familiares divulgado pelo perfil:
+
+- Roberval teria ido ao local para deixar os dois filhos com a ex-companheira quando foi atingido pelos disparos.
+- A família aponta o atual namorado da mulher como o suspeito de ter atirado.
+- A mãe afirma que o filho foi morto na presença das crianças.
+- A família cobra que o caso seja esclarecido e que o responsável seja identificado e responda pelo crime.
+
+**Essa é a versão da família.** A identidade do autor dos disparos não foi confirmada oficialmente pela polícia. Sobre a idade da vítima, o Cardinot informou 31 anos; na publicação com o relato da mãe, o Igarassu no Ar informou 30.
 
 ## A versão da *ex-companheira*
 
