@@ -18,6 +18,18 @@ Segundo a versão dela, divulgada pelo Igarassu no Ar, ela estava dentro de um c
 
 **Essa é a versão de uma das pessoas envolvidas.** O nome do homem apontado como autor dos disparos não foi divulgado, e não há confirmação oficial sobre quem atirou nem sobre como o crime aconteceu.
 
+## Por que a gente *não mostra o vídeo*
+
+Um vídeo em que a ex-companheira da vítima conta a versão dela está circulando em perfis e páginas da região. **O Igarassu Ordinário decidiu não publicar esse vídeo, nem o áudio, nem o nome ou o perfil dela.** E explica por quê:
+
+- **Ela não é investigada oficialmente.** Até agora, a polícia não apontou nenhuma participação dela no crime. Mostrar o rosto de alguém num caso de homicídio, sem acusação formal, transforma essa pessoa em alvo.
+- **Ela apagou as redes sociais depois do vídeo.** Repostar a imagem dela espalha de novo o rosto de uma mulher que virou alvo de ataques, e pode colocar em risco ela e os filhos, que são crianças.
+- **No vídeo, ela faz acusações contra a vítima.** O homem que morreu não pode mais responder. A gente não publica acusação contra uma vítima que ainda não foi confirmada por quem investiga.
+- **Ela mesma tirou o vídeo do ar.** Republicar o que a pessoa apagou, num caso como esse, não ajuda a esclarecer nada. Só aumenta o julgamento nas redes.
+- **O que interessa ao leitor já está aqui:** a versão dela está resumida nesta matéria, com o aviso de que é a versão de uma das pessoas envolvidas.
+
+Quem decide quem é culpado é a investigação e a Justiça, não as redes sociais. Por isso, o nosso pedido: **não compartilhe o vídeo, não exponha os filhos e não ameace ninguém.** Ameaçar alguém, mesmo pela internet, também é crime. Quem tiver informação sobre o caso deve procurar a polícia.
+
 ## O que *falta esclarecer*
 
 - Quem atirou, e se o suspeito foi localizado ou preso.
