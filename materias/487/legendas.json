@@ -1,0 +1,22 @@
+{
+  "selo": "Cruz de Rebouças",
+  "titulo": "Praça Maria do Carmo de *Souza*",
+  "fotos": [
+    {
+      "arquivo": "praca-aerea.jpg",
+      "alt": "Vista aérea da praça, com parquinho na areia, aparelhos de ginástica, mesas de jogos, calçadas amarelas e árvores grandes, ao lado do CIE",
+      "legenda": "Vista de cima: parquinho, academia ao ar livre e mesas de jogos, ao lado do CIE."
+    },
+    {
+      "arquivo": "placa-inauguracao.jpg",
+      "alt": "Prefeita Elcione Ramos e outras pessoas descerrando a placa da Praça Maria do Carmo de Souza",
+      "legenda": "Descerramento da placa, na entrega desta quarta (2)."
+    },
+    {
+      "arquivo": "indicacao-550-2023.jpg",
+      "alt": "Documento da Câmara Municipal de Igarassu: Indicação nº 550/2023, da vereadora Irene Rosa da Silva Marques, sugerindo uma praça ao lado do Ginásio Esportivo de Cruz de Rebouças",
+      "legenda": "Indicação nº 550/2023, de 6 de junho de 2023: a vereadora Irene pediu a praça ao lado do Ginásio Esportivo de Cruz de Rebouças."
+    }
+  ],
+  "credito": "Fotos: reprodução/redes sociais · Documento: Câmara Municipal de Igarassu"
+}
