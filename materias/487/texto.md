@@ -32,4 +32,8 @@ Uma praça no bairro faz diferença no dia a dia de quem mora perto. É lugar pr
 
 Valorizar a comunidade é isso: levar o cuidado pra perto de onde o povo mora, e não só pro centro. Mas praça nova só continua nova com manutenção da prefeitura e cuidado de quem usa. Brinquedo quebrado, lâmpada queimada e lixo no chão: é pra cobrar e pra cuidar.
 
-> Quem foi Maria do Carmo de Souza? A gente não encontrou a história da homenageada. Se tu conheceu ela ou é da família, conta pra gente pelo [Sugira uma matéria](https://igarassuordinario.github.io/sugira/) que essa história merece estar aqui.
+## Quem foi *Maria do Carmo*
+
+A homenageada é a saudosa mãe do vereador Valdemir Nunes de Souza, o Magulla, atual presidente da Câmara de Igarassu. Dona Maria do Carmo de Souza foi moradora antiga de Cruz de Rebouças, o mesmo bairro que agora ganha uma praça com o nome dela.
+
+> Se tu conheceu dona Maria do Carmo e tem uma lembrança dela pra contar, manda pra gente pelo [Sugira uma matéria](https://igarassuordinario.github.io/sugira/).
