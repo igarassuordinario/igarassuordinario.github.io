@@ -36,4 +36,4 @@ Valorizar a comunidade é isso: levar o cuidado pra perto de onde o povo mora, e
 
 A homenageada é a saudosa mãe do vereador Valdemir Nunes de Souza, o Magulla, atual presidente da Câmara de Igarassu. Dona Maria do Carmo de Souza foi moradora antiga de Cruz de Rebouças, o mesmo bairro que agora ganha uma praça com o nome dela.
 
-> Se tu conheceu dona Maria do Carmo e tem uma lembrança dela pra contar, manda pra gente pelo [Sugira uma matéria](https://igarassuordinario.github.io/sugira/).
+> Se tu conheceu dona Maria do Carmo e tem uma lembrança dela pra contar, manda pra gente pelo [Sugira uma matéria](https://igarassuordinario.com.br/sugira/).

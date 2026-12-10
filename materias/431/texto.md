@@ -14,7 +14,7 @@ Igarassu é um dos núcleos de povoamento mais antigos do Brasil. Segundo o IBGE
 
 No começo da colonização, o país era dividido em poucas vilas, e cada uma tomava conta de um território enorme. Com o tempo, os povoados do interior cresceram, ganharam igreja, comércio e gente, e passaram a pedir para ter a própria administração. Foi assim que o mapa de Pernambuco foi sendo recortado.
 
-Já contamos como começou essa história, com o Foral de 1537, Paulista e Abreu e Lima, na matéria [História de Igarassu: como a cidade que já foi grandona perdeu pedaços](https://igarassuordinario.github.io/m/302). Esta aqui é a continuação: o mapa completo.
+Já contamos como começou essa história, com o Foral de 1537, Paulista e Abreu e Lima, na matéria [História de Igarassu: como a cidade que já foi grandona perdeu pedaços](https://igarassuordinario.com.br/m/302). Esta aqui é a continuação: o mapa completo.
 
 ## Entenda as *palavras* antes
 

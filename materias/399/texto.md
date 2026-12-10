@@ -27,8 +27,8 @@ Em Paulista, o cenário é o mesmo: Maria Farinha (em frente ao Cabanga Iate Clu
 
 > Resumindo: pelo boletim desta semana, quem quiser praia com água aprovada no Litoral Norte tem endereço certo, e é aqui em Igarassu.
 
-Quer entender a discussão sobre o acesso a Mangue Seco? A gente explicou tudo aqui: igarassuordinario.github.io/m/313
+Quer entender a discussão sobre o acesso a Mangue Seco? A gente explicou tudo aqui: igarassuordinario.com.br/m/313
 
-Quer ver com os próprios olhos? O boletim completo da CPRH está aqui embaixo, e dá pra baixar o PDF original: igarassuordinario.github.io/materias/399/cprh-informativo-48-2026.pdf
+Quer ver com os próprios olhos? O boletim completo da CPRH está aqui embaixo, e dá pra baixar o PDF original: igarassuordinario.com.br/materias/399/cprh-informativo-48-2026.pdf
 
 *Fonte: CPRH, Informativos 47 e 48/2026 (boletim de balneabilidade), divulgados pelo perfil Recife Clima.*

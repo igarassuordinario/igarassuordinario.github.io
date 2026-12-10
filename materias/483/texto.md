@@ -28,4 +28,4 @@ A Secretaria de Cidades diz que o vandalismo atrasa o serviço e gera prejuízo 
 
 Drenagem que tá sendo feita pro bairro não pode virar lixeira, visse?
 
-Lembra da matéria anterior? Em 28 de novembro, a prefeita Elcione Ramos disse que a drenagem do Pitanga está sendo feita toda em pedra-rachão: igarassuordinario.github.io/m/397
+Lembra da matéria anterior? Em 28 de novembro, a prefeita Elcione Ramos disse que a drenagem do Pitanga está sendo feita toda em pedra-rachão: igarassuordinario.com.br/m/397
