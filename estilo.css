@@ -339,3 +339,24 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 .libras-fechar span { font-size: 1.2rem; line-height: 1; }
 .libras-fechar:hover { filter: brightness(1.08); }
 .sobre { padding-top: 32px; padding-bottom: 48px; }
+
+/* Assinatura e data embaixo do título da matéria */
+.materia-byline { font-size: 0.9rem; font-weight: 600; color: rgba(255,255,255,.9); }
+.materia-byline a { color: var(--amarelo); font-weight: 800; }
+/* Imagem principal da matéria (1200×630, a mesma do compartilhamento) */
+.materia-imagem { margin: 0; }
+.materia-imagem img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; border-radius: var(--raio); }
+/* Nota de correção no fim da matéria */
+.materia-correcao { padding: 16px 20px; background: var(--creme); border-left: 6px solid var(--laranja); border-radius: var(--raio); display: flex; flex-direction: column; gap: 8px; }
+.materia-correcao a { color: var(--verde-escuro); font-weight: 700; }
+/* "Fonte preferida do Google": discreto, verde da marca */
+.fonte-preferida { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 18px; border-radius: var(--raio); background: var(--creme); border: 1px solid var(--linha); }
+.fonte-preferida p { margin: 0; font-weight: 700; font-size: 0.92rem; }
+.rodape .fonte-preferida { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.2); color: var(--branco); }
+.rodape .fonte-preferida .botao { background: var(--amarelo); color: var(--escuro); }
+/* Páginas de serviço (vagas, telefones) e de confiança (correções, privacidade, termos) */
+.atualizado { font-size: 0.85rem; color: var(--texto-suave); font-weight: 600; }
+.cartoes-servico, .materia-texto .cartoes-servico { display: grid; gap: 12px; padding: 0; list-style: none; }
+.cartoes-servico li { padding: 14px 18px; background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); }
+.cartoes-servico .tel { font-size: 1.15rem; font-weight: 900; color: var(--verde-escuro); }
+.cartoes-servico small { display: block; color: var(--texto-suave); margin-top: 4px; }
