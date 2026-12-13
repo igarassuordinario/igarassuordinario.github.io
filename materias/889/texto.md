@@ -17,8 +17,8 @@ Segundo um criador local, o rio fica no bairro **Bela Vista**, que o povo també
 
 Segundo o vídeo do **@j.pernambuco** (de 30 de novembro), o rio fica a cerca de **4 km da BR-101**. O caminho:
 
-- na BR-101, **sentido Recife**, a referência é o **Cemitério Santa Amélia**;
-- logo depois do cemitério, entra na **primeira rua à direita**;
+- na BR-101, **sentido Recife**, a referência é a **Sementeira Santa Amélia**;
+- logo depois da sementeira, entra na **primeira rua à direita**;
 - depois da ponte, faz uma **leve curva à direita**;
 - entra **à direita na praça** e segue em frente pela **estrada de terra** até o rio.
 
