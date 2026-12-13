@@ -1,6 +1,6 @@
 *Por Igarassu Ordinário · com informações do vereador Maguila*
 
-Quem tem menino em casa doido pra gastar energia, se liga: tem judô de graça na praça. O projeto **Judô na Praça para Todos**, da **Academia Walter Pimentel**, fez a segunda aula na **Praça da Saramandaia**, segundo postagem do vereador Maguila, presidente da Câmara, que diz apoiar o projeto.
+Quem tem menino em casa doido pra gastar energia, se liga: tem judô na praça. O projeto **Judô na Praça para Todos**, da **Academia Walter Pimentel**, fez a segunda aula na **Praça da Saramandaia**, segundo postagem do vereador Maguila, presidente da Câmara, que diz apoiar o projeto.
 
 ## Como *funciona*
 
