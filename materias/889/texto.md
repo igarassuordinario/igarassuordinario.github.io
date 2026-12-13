@@ -52,6 +52,13 @@ O próprio vídeo que mostrou o rio mostra também uma **pilha de garrafas e emb
 - **não faz fogueira** na margem;
 - **respeita os moradores** do caminho: som baixo e carro estacionado sem atrapalhar ninguém.
 
+## Coloca no *roteiro*
+
+Igarassu fica a cerca de **30 km do Recife** pela BR-101, e o banho de rio combina com outros passeios na cidade no mesmo dia:
+
+- o **Sítio Histórico**, com a [Igreja dos Santos Cosme e Damião, a mais antiga do Brasil ainda em funcionamento](https://igarassuordinario.com.br/m/883);
+- a [Igreja do Pasmado](https://igarassuordinario.com.br/m/890), na beira da BR-101: a capela de 1821 que ficou de pé quando a vila sumiu.
+
 ## Onde *conferir*
 
 - Vídeo do caminho: [@j.pernambuco no Instagram](https://www.instagram.com/reel/DgYnPluPfYc/), de 30/11/2026 (o vídeo está no fim desta página).
