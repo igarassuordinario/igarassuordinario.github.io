@@ -1,6 +1,6 @@
 *Por Igarassu Ordinário · com resposta da Secretaria de Comunicação e da ADEMIG e informações do Diário Oficial do município*
 
-Lembra das duas contratações sem licitação para o CTEN, o Complexo de Tecnologia, Empreendedorismo e Negócios, em Saramandaia? A gente contou aqui que a Agência de Desenvolvimento Econômico de Igarassu (ADEMIG) contratou **R$ 213.909** em obras para o prédio, segundo o Diário Oficial de 4 de dezembro. Aí o Igarassu Ordinário foi perguntar à Prefeitura: por que sem licitação, quando a obra termina e se o CTEN fecha.
+Lembra das duas contratações sem licitação para o CTEN, o Complexo de Tecnologia, Empreendedorismo e Negócios, na Saramandaia? A gente contou aqui que a Agência de Desenvolvimento Econômico de Igarassu (ADEMIG) contratou **R$ 213.909** em obras para o prédio, segundo o Diário Oficial de 4 de dezembro. Aí o Igarassu Ordinário foi perguntar à Prefeitura: por que sem licitação, quando a obra termina e se o CTEN fecha.
 
 A resposta chegou no domingo (13), às 0h39, por e-mail do secretário de Comunicação, **Alex Moriá**, com um documento assinado pelo presidente da ADEMIG, **Alexandre de Souza Lira**. Veio antes do prazo que a gente tinha dado.
 
