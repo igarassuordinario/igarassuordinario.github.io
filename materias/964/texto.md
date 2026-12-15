@@ -6,10 +6,12 @@ Segundo ele, a reabertura é uma **ação conjunta da Prefeitura de Igarassu, da
 
 ## O que a capela vai *ter*
 
-- **Exposição de quadros do artista Edson Grafite**, que morreu recentemente, segundo Jorgito;
-- a **Secretaria de Patrimônio Histórico, Cultura e Turismo** vai passar a funcionar na **sacristia** da capela (a sala ao lado do altar, onde ficam as coisas da missa).
+- **Exposição permanente com quadros do artista Edson Grafite**, que morreu recentemente. Segundo Jorgito, a família disponibilizou as obras para ficarem na capela direto;
+- a **Secretaria de Patrimônio Histórico, Cultura e Turismo** vai passar a funcionar na **sacristia** da capela (a sala ao lado do altar, onde ficam as coisas da missa). Segundo ele, a secretaria já começa a funcionar lá **na semana que vem**, mas ainda faltam detalhes de pintura.
 
-A Prefeitura não informou quando a secretaria muda para lá nem até quando fica a exposição.
+## Quando dá pra *visitar*
+
+Segundo Jorgito, a visitação é **todos os dias, das 7h às 13h**, "mesmo horário do expediente da Prefeitura".
 
 ## A *agenda* de hoje
 
@@ -20,6 +22,6 @@ A gente contou a história da capela, que é de **1774**, e da paróquia [nesta 
 
 ## Onde *conferir*
 
-As informações sobre o tempo fechada, a exposição e a secretaria são de Jorgito Barretto, em áudio enviado ao Igarassu Ordinário. A foto é de vídeo do Igarassu Ordinário.
+As informações sobre o tempo fechada, a exposição, a secretaria e a visitação são de Jorgito Barretto, em áudio e mensagem enviados ao Igarassu Ordinário. A foto é de vídeo do Igarassu Ordinário.
 
 Tu lembra da Capela do Livramento aberta? Vai na reabertura? Conta pra gente. 💚
