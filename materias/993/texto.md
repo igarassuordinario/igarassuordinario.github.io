@@ -36,6 +36,6 @@ O Instituto Neoenergia e a Prefeitura **não informaram** quanto custou a ilumin
 
 ## Onde *conferir*
 
-O anúncio do projeto está no [site da Neoenergia](https://www.neoenergia.com/web/pernambuco/w/instituto-neoenergia-ilumina-igreja-mais-antiga-do-brasil-pernambuco-1). A foto e o vídeo são do Igarassu Ordinário. No mesmo dia, a **Capela do Livramento** reabriu depois de mais de seis anos fechada ([leia aqui](https://igarassuordinario.com.br/m/964)).
+O anúncio do projeto está no [site da Neoenergia](https://www.neoenergia.com/web/pernambuco/w/instituto-neoenergia-ilumina-igreja-mais-antiga-do-brasil-pernambuco-1). A foto e o vídeo, que está aqui em cima e no [Instagram do Igarassu Ordinário](https://www.instagram.com/reel/Dg_KRetSElD/), são nossos. No mesmo dia, a **Capela do Livramento** reabriu depois de mais de seis anos fechada ([leia aqui](https://igarassuordinario.com.br/m/964)).
 
 Já foi ver a igreja iluminada? Conta pra gente como ficou. 💚
