@@ -6,7 +6,7 @@ Segundo ele, a reabertura é uma **ação conjunta da Prefeitura de Igarassu, da
 
 ## O que a capela vai *ter*
 
-- **Exposição permanente com quadros do artista Edson Grafite**, que morreu recentemente. Segundo Jorgito, a família disponibilizou as obras para ficarem na capela direto;
+- **Exposição permanente com quadros do artista Edson Bezerra, o Edson Grafiti**, que morreu recentemente. Segundo Jorgito, a família disponibilizou as obras para ficarem na capela direto;
 - a **Secretaria de Patrimônio Histórico, Cultura e Turismo** vai passar a funcionar na **sacristia** da capela (a sala ao lado do altar, onde ficam as coisas da missa). Segundo ele, a secretaria já começa a funcionar lá **na semana que vem**, mas ainda faltam detalhes de pintura.
 
 ## Quando dá pra *visitar*
