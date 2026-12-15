@@ -1,0 +1,25 @@
+*Por Igarassu Ordinário · com informações de Jorgito Barretto, secretário executivo de Patrimônio Histórico da Prefeitura de Igarassu*
+
+Depois de **mais de seis anos fechada**, a **Capela de Nossa Senhora do Livramento** reabre ao público nesta terça-feira (15), no Centro de Igarassu, ao lado da Prefeitura. Quem contou ao Igarassu Ordinário foi **Jorgito Barretto**, secretário executivo de Patrimônio Histórico da Prefeitura, em áudio enviado nesta manhã.
+
+Segundo ele, a reabertura é uma **ação conjunta da Prefeitura de Igarassu, da Arquidiocese de Olinda e Recife e da paróquia** de Igarassu.
+
+## O que a capela vai *ter*
+
+- **Exposição de quadros do artista Edson Grafite**, que morreu recentemente, segundo Jorgito;
+- a **Secretaria de Patrimônio Histórico, Cultura e Turismo** vai passar a funcionar na **sacristia** da capela (a sala ao lado do altar, onde ficam as coisas da missa).
+
+A Prefeitura não informou quando a secretaria muda para lá nem até quando fica a exposição.
+
+## A *agenda* de hoje
+
+- **16h:** inauguração da **iluminação cênica do Sítio Histórico**, segundo a Prefeitura;
+- **19h30:** **missa de reabertura** da capela, que também encerra o ano dos seminaristas, segundo a Paróquia dos Santos Cosme e Damião.
+
+A gente contou a história da capela, que é de **1774**, e da paróquia [nesta matéria](https://igarassuordinario.com.br/m/907).
+
+## Onde *conferir*
+
+As informações sobre o tempo fechada, a exposição e a secretaria são de Jorgito Barretto, em áudio enviado ao Igarassu Ordinário. A foto é de vídeo do Igarassu Ordinário.
+
+Tu lembra da Capela do Livramento aberta? Vai na reabertura? Conta pra gente. 💚

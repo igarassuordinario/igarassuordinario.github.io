@@ -15,7 +15,7 @@ São dois horários diferentes: a luz é às 16h e a missa, às 19h30. A reabert
 
 A Capela do Livramento é de **1774** e faz parte do centro histórico de Igarassu. Foi **tombada pelo Iphan em 1951**, segundo a enciclopédia Wikipédia. Ou seja: tem mais de 250 anos.
 
-A paróquia não informou por quanto tempo a capela ficou fechada nem o que foi feito nela antes da reabertura.
+A capela passou **mais de seis anos fechada**, segundo Jorgito Barretto, secretário executivo de Patrimônio Histórico da Prefeitura. Na reabertura, ela ganha exposição de quadros do artista Edson Grafite e vai abrigar a Secretaria de Patrimônio Histórico, Cultura e Turismo na sacristia ([leia aqui](https://igarassuordinario.com.br/m/964)). A paróquia não informou o que foi feito nela antes da reabertura.
 
 ## Quem *reabre*: a paróquia da igreja mais antiga
 
