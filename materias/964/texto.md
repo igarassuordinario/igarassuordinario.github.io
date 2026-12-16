@@ -26,6 +26,6 @@ A gente contou a história da capela, que é de **1774**, e da paróquia [nesta 
 
 ## Onde *conferir*
 
-As informações sobre o tempo fechada, a exposição, a secretaria e a visitação são de Jorgito Barretto, em áudio e mensagem enviados ao Igarassu Ordinário. A foto de dia é de vídeo do Igarassu Ordinário; a foto e o vídeo da noite são do **Blog Virtual Informa**, que cedeu as imagens.
+As informações sobre o tempo fechada, a exposição, a secretaria e a visitação são de Jorgito Barretto, em áudio e mensagem enviados ao Igarassu Ordinário. A foto de dia é de vídeo do Igarassu Ordinário; a foto e o vídeo da noite são do [Blog Virtual Informa](https://www.instagram.com/virttualinforma/), que cedeu as imagens.
 
 Tu lembra da Capela do Livramento aberta? Vai na reabertura? Conta pra gente. 💚
