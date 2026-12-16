@@ -4,6 +4,8 @@ Passou pelo Sítio Histórico de noite? Então tu viu: a **Igreja dos Santos Cos
 
 A igreja é de **1535** e é reconhecida pelo **Iphan** como a **mais antiga do Brasil em funcionamento**, segundo o Instituto Neoenergia.
 
+![A igreja acesa e o povo chegando no largo, na noite de terça (15). Vídeo: Blog Virtual Informa.](clipe-igreja-iluminada.mp4)
+
 ## De onde veio a *luz*
 
 - É o **Programa de Iluminação Cultural do Instituto Neoenergia**, criado em **2015**. Igarassu é a **nona edição**;
@@ -36,6 +38,6 @@ O Instituto Neoenergia e a Prefeitura **não informaram** quanto custou a ilumin
 
 ## Onde *conferir*
 
-O anúncio do projeto está no [site da Neoenergia](https://www.neoenergia.com/web/pernambuco/w/instituto-neoenergia-ilumina-igreja-mais-antiga-do-brasil-pernambuco-1). A foto e o vídeo, que está aqui em cima e no [Instagram do Igarassu Ordinário](https://www.instagram.com/reel/Dg_KRetSElD/), são nossos. No mesmo dia, a **Capela do Livramento** reabriu depois de mais de seis anos fechada ([leia aqui](https://igarassuordinario.com.br/m/964)).
+O anúncio do projeto está no [site da Neoenergia](https://www.neoenergia.com/web/pernambuco/w/instituto-neoenergia-ilumina-igreja-mais-antiga-do-brasil-pernambuco-1). O vídeo do espetáculo inteiro, aqui embaixo e no [Instagram do Igarassu Ordinário](https://www.instagram.com/reel/Dg_KRetSElD/), e a primeira foto são nossos. O vídeo curto e as outras fotos são do **Blog Virtual Informa**, que também estava no Sítio Histórico e cedeu as imagens. No mesmo dia, a **Capela do Livramento** reabriu depois de mais de seis anos fechada ([leia aqui](https://igarassuordinario.com.br/m/964)).
 
 Já foi ver a igreja iluminada? Conta pra gente como ficou. 💚

@@ -18,10 +18,14 @@ Segundo Jorgito, a visitação é **todos os dias, das 7h às 13h**, "mesmo hor�
 - **16h:** inauguração da **iluminação cênica do Sítio Histórico**, segundo a Prefeitura;
 - **19h30:** **missa de reabertura** da capela, que também encerra o ano dos seminaristas, segundo a Paróquia dos Santos Cosme e Damião.
 
+## A *noite* da reabertura
+
+![A fachada da capela acesa e o povo na porta, na noite de terça (15). Vídeo: Blog Virtual Informa.](clipe-capela-noite-reabertura.mp4)
+
 A gente contou a história da capela, que é de **1774**, e da paróquia [nesta matéria](https://igarassuordinario.com.br/m/907).
 
 ## Onde *conferir*
 
-As informações sobre o tempo fechada, a exposição, a secretaria e a visitação são de Jorgito Barretto, em áudio e mensagem enviados ao Igarassu Ordinário. A foto é de vídeo do Igarassu Ordinário.
+As informações sobre o tempo fechada, a exposição, a secretaria e a visitação são de Jorgito Barretto, em áudio e mensagem enviados ao Igarassu Ordinário. A foto de dia é de vídeo do Igarassu Ordinário; a foto e o vídeo da noite são do **Blog Virtual Informa**, que cedeu as imagens.
 
 Tu lembra da Capela do Livramento aberta? Vai na reabertura? Conta pra gente. 💚
