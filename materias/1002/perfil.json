@@ -1,0 +1,26 @@
+{
+  "selo": "Artista da Terra · nº 1",
+  "nome": "Ronaldo *Catraca*",
+  "nomeCivil": "Ronaldo Antônio Pereira",
+  "arte": "Esculpe Igarassu na casca do cajá",
+  "retrato": "ronaldo-catraca.jpg",
+  "retratoAlt": "Ronaldo Catraca sentado, com uma casca de cajá na mão",
+  "ficha": [
+    { "rotulo": "Nasceu", "valor": "Igarassu, 1988" },
+    { "rotulo": "Mora", "valor": "Na Saramandaia" },
+    { "rotulo": "Matéria-prima", "valor": "Casca do tronco do pé de cajá" },
+    { "rotulo": "Ferramentas", "valor": "Formões e goivas" },
+    { "rotulo": "Retrata", "valor": "Igrejas e casarios de Igarassu" },
+    { "rotulo": "Já foi", "valor": "Guia de turismo no Sítio Histórico" }
+  ],
+  "trajetoria": [
+    "Fenearte 2016 a 2019",
+    "Campeão de xilogravura mais rápida (2019)",
+    "Maracatu Estrela Brilhante: 22 anos",
+    "Tem Tinta na Saramandaia (2019)",
+    "Educaartes, Abreu e Lima (2017 e 2018)"
+  ],
+  "frase": "Bem-vindo ao mundo da criatividade.",
+  "instagram": "@ronaldo_catraca",
+  "whatsapp": "(81) 99155-3186"
+}
