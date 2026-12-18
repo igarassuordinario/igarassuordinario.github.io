@@ -2,20 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://igarassuordinario.com.br/</loc><lastmod>2026-12-18</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/cidade/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://igarassuordinario.com.br/categoria/servico/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://igarassuordinario.com.br/categoria/servico/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/cultura-e-eventos/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/historia/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/comercio-local/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/seguranca/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/cruz-de-reboucas/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://igarassuordinario.com.br/bairro/sitio-historico/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/agamenon-magalhaes/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://igarassuordinario.com.br/bairro/sitio-historico/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://igarassuordinario.com.br/bairro/mangue-seco/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://igarassuordinario.com.br/bairro/mangue-seco/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/saramandaia/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/tres-ladeiras/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/beira-mar/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/bela-vista/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/bairro/nova-cruz/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://igarassuordinario.com.br/bairro/coroa-do-aviao/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/sobre/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://igarassuordinario.com.br/vagas/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/telefones-uteis/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -25,7 +26,10 @@
 <url><loc>https://igarassuordinario.com.br/privacidade/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://igarassuordinario.com.br/termos/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://igarassuordinario.com.br/resumo/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://igarassuordinario.com.br/materia/1202-13-dos-servidores-da-prefeitura-de-igarassu-caiu-nesta-sexta/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://igarassuordinario.com.br/materia/1203-sitio-historico-coroa-do-aviao-cuieiras-cinco-passeios-em-igarassu/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1172-praca-maria-do-carmo-de-souza-ao-lado-do-cie/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://igarassuordinario.com.br/materia/1187-ifpe-campus-igarassu-divulga-resultado-final-da-selecao-de-bolsistas/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1124-mestre-artesao-roberto-vital-transforma-madeira-em-arte-no-atelie/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1098-jantar-natalino-chega-a-tres-ladeiras-nesta-quinta-17-com/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1086-manchas-de-oleo-aparecem-em-duas-praias-de-goiana-no/</loc><lastmod>2026-12-18</lastmod></url>
