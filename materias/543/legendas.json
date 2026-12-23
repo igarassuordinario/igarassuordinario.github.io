@@ -1,0 +1,17 @@
+{
+  "selo": "Mangue Seco",
+  "titulo": "Caravela na *areia*",
+  "fotos": [
+    {
+      "arquivo": "caravela-mangue-seco.jpg",
+      "alt": "Caravela-portuguesa na areia molhada da praia: uma bolsa transparente arroxeada com um tentáculo azul comprido esticado sobre a areia",
+      "legenda": "A caravela na areia molhada de Mangue Seco, nesta sexta (4)."
+    },
+    {
+      "arquivo": "caravela-tentaculo.jpg",
+      "alt": "Caravela-portuguesa na areia, com o tentáculo azul esticado em direção a um tufo de algas verdes",
+      "legenda": "O tentáculo azul esticado na areia, ao lado das algas."
+    }
+  ],
+  "credito": "Imagens: reprodução de vídeo de @matheus__producaoofc"
+}

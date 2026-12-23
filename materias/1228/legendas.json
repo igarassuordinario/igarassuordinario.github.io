@@ -1,0 +1,12 @@
+{
+  "selo": "Cruz de Rebouças",
+  "titulo": "A praça *acesa* pro Natal",
+  "fotos": [
+    { "arquivo": "letreiro.jpg", "alt": "Letreiro colorido escrito Cruz de Rebouças, com um coração vermelho do lado, na praça à noite; árvores de luz e estrelas ao fundo.", "legenda": "O letreiro de Cruz de Rebouças com a decoração de Natal." },
+    { "arquivo": "coracao.jpg", "alt": "Coração vermelho grande, contornado de luzinhas, no meio da praça de piso colorido, à noite; árvores de luz e casinhas ao fundo.", "legenda": "O coração de luz no meio da praça." },
+    { "arquivo": "arcos.jpg", "alt": "Arcos de luz amarela com estrelas brancas na ponta, formando um corredor sobre o piso vermelho e azul da praça, à noite.", "legenda": "Os arcos com estrelas formam um corredor de luz." },
+    { "arquivo": "casinhas.jpg", "alt": "Fileira de casinhas brancas de telhado laranja, com guirlanda na frente e cobertas de pisca-pisca, à noite.", "legenda": "A fileira de casinhas com guirlanda e pisca-pisca." },
+    { "arquivo": "arvore.jpg", "alt": "Árvore de Natal alta feita de estrutura de luz, com estrela no topo, ao lado de um poste aceso, à noite.", "legenda": "Uma das árvores de luz da praça." }
+  ],
+  "credito": "Fotos: vice-prefeito Amaury Henrique (Instagram @amauryhenriqueigarassu)."
+}

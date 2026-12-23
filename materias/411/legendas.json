@@ -1,0 +1,16 @@
+{
+  "selo": "Checamos",
+  "titulo": "Os envolvidos e *a conta* em cards",
+  "fotos": [
+    { "arquivo": "os-envolvidos.jpg", "alt": "Fotos oficiais do TSE de Júnior do Habitat e Roosivel, do Podemos, e de Irmão Almir, do Solidariedade, com os votos de cada um em 2024", "legenda": "Júnior do Habitat (Podemos, 1.322 votos), Roosivel (Podemos, 1.125) e Irmão Almir (Solidariedade, 906). Fotos do registro de candidatura no TSE." },
+    { "arquivo": "carrossel-01.jpg", "alt": "Card 1: Quem fica com a cadeira de Júnior do Habitat?", "legenda": "Duas versões circularam; a gente refez a conta com os dados oficiais do TSE." },
+    { "arquivo": "carrossel-02.jpg", "alt": "Card 2: o que aconteceu no processo", "legenda": "Primeiro, o que aconteceu no processo." },
+    { "arquivo": "carrossel-03.jpg", "alt": "Card 3: as duas versões que circularam", "legenda": "As duas versões que circularam em 28/11." },
+    { "arquivo": "carrossel-04.jpg", "alt": "Card 4: a conta com os números oficiais, com quociente de 4.668 e mínimo de 934 votos", "legenda": "A conta com os números oficiais: quociente de 4.668 e mínimo de 934 votos." },
+    { "arquivo": "carrossel-05.jpg", "alt": "Card 5: por que a média não basta, com as 3 fases da divisão das cadeiras", "legenda": "Por que a média maior não basta." },
+    { "arquivo": "carrossel-06.jpg", "alt": "Card 6: a simulação das 4 sobras, com Roosivel na quarta vaga", "legenda": "A simulação das 4 sobras." },
+    { "arquivo": "carrossel-07.jpg", "alt": "Card 7: o que confere e o que não confere nas duas versões", "legenda": "O que confere e o que não confere." },
+    { "arquivo": "carrossel-08.jpg", "alt": "Card 8: ainda não é oficial, depende da retotalização e de possível recurso", "legenda": "Ainda não é oficial." }
+  ],
+  "credito": "Cards: Igarassu Ordinário. Fotos: TSE, registro de candidatura das eleições 2024. Números: resultados oficiais do TSE."
+}

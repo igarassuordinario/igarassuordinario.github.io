@@ -1,0 +1,27 @@
+{
+  "selo": "Sítio Histórico",
+  "titulo": "A igreja com a luz *nova*",
+  "fotos": [
+    {
+      "arquivo": "igreja-cosme-damiao-iluminada.jpg",
+      "alt": "Igreja dos Santos Cosme e Damião, branca, com torre à esquerda, iluminada à noite; pessoas no adro de pedra.",
+      "legenda": "A Igreja dos Santos Cosme e Damião com a iluminação cênica, na noite desta terça (15). (Foto: Igarassu Ordinário)"
+    },
+    {
+      "arquivo": "igreja-e-museu-iluminados.jpg",
+      "alt": "Largo de pedra à noite com a Igreja dos Santos Cosme e Damião iluminada e, à esquerda, o casarão do Museu Histórico com as arcadas acesas; pessoas e guardas municipais no largo, cavaletes laranja e postes de luz.",
+      "legenda": "A igreja e, do lado, o Museu Histórico de Igarassu, os dois com a luz nova, e o povo no largo na noite de terça (15). (Foto: Blog Virtual Informa)"
+    },
+    {
+      "arquivo": "fachada-iluminada-detalhe.jpg",
+      "alt": "Fachada branca da igreja de perto, à noite: a torre com o sino aceso, os nichos dos santos em luz amarela, janelas vermelhas e o frontão iluminado por baixo.",
+      "legenda": "De pertinho: a luz destaca a torre, os nichos dos santos, as janelas e o frontão. (Foto: Blog Virtual Informa)"
+    },
+    {
+      "arquivo": "igreja-lateral-adro.jpg",
+      "alt": "A igreja iluminada vista de lado, com a parede comprida branca e janelas vermelhas; pessoas sentadas no adro.",
+      "legenda": "Gente sentada no adro, aproveitando a igreja acesa. (Foto: Blog Virtual Informa)"
+    }
+  ],
+  "credito": "Fotos: Igarassu Ordinário (1) e Blog Virtual Informa (2 a 4)."
+}

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tour pelo Sítio Histórico de Igarassu (protótipo) | Igarassu Ordinário</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0E8D40">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+@font-face{font-family:Montserrat;font-weight:700;src:url(/fontes/montserrat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:800;src:url(/fontes/montserrat-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:900;src:url(/fontes/montserrat-latin-900-normal.woff2) format('woff2')}
+:root{--verde:#0E8D40;--verde-escuro:#0B7A37;--verde-vivo:#25BA5C;--amarelo:#FFCA3E;--laranja:#F58D1E;--vermelho:#E43A2D;--creme:#FFF8E8;--tinta:#231F00}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:Montserrat,system-ui,sans-serif;font-weight:700;color:var(--tinta);background:var(--verde);background-image:radial-gradient(rgba(255,255,255,.13) 1.6px,transparent 2px);background-size:26px 26px;display:flex;flex-direction:column}
+.faixa{display:flex;height:8px;flex:none}.faixa i{flex:1}.faixa i:nth-child(1){background:var(--laranja)}.faixa i:nth-child(2){background:var(--vermelho)}.faixa i:nth-child(3){background:var(--verde-vivo)}
+header{flex:none;display:flex;align-items:center;gap:12px;padding:12px max(16px,env(safe-area-inset-left)) 10px;color:#fff}
+header img{width:44px;height:44px;border-radius:50%;border:3px solid var(--creme);background:#fff}
+header h1{font-weight:900;font-size:19px;line-height:1.05;text-transform:uppercase}
+header h1 b{color:var(--amarelo)}
+.selo{display:inline-block;background:var(--amarelo);color:var(--tinta);font-weight:800;font-size:11px;text-transform:uppercase;border-radius:99px;padding:3px 9px;margin-top:4px}
+#mapa{flex:none;height:40vh;height:40dvh;min-height:220px;border-top:4px solid var(--tinta);border-bottom:4px solid var(--tinta)}
+.painel{flex:1;overflow:auto;background:var(--creme);border-radius:22px 22px 0 0;margin-top:-18px;position:relative;z-index:500;padding:16px max(16px,env(safe-area-inset-left)) calc(16px + env(safe-area-inset-bottom))}
+.gps{display:flex;align-items:center;gap:10px;font-size:14px;margin-bottom:12px}
+.gps .bola{width:12px;height:12px;border-radius:50%;background:#bbb;flex:none}
+.gps.ok .bola{background:var(--verde-vivo);box-shadow:0 0 0 4px rgba(37,186,92,.25)}
+button,.botao{font:inherit;font-weight:800;border:0;border-radius:99px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn-verde{background:var(--verde);color:#fff}.btn-vermelho{background:var(--vermelho);color:#fff}.btn-claro{background:#fff;color:var(--tinta);border:2px solid var(--tinta)}
+.lista{display:grid;gap:10px}
+.ponto{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px 12px;cursor:pointer;border:2px solid transparent;text-align:left;width:100%}
+.ponto.perto{border-color:var(--amarelo);background:#fffbea}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--verde);color:#fff;display:grid;place-items:center;font-weight:900}
+.ponto small{display:block;font-size:12px;color:#555;font-weight:700}
+.ponto .dist{margin-left:auto;font-size:13px;white-space:nowrap;color:var(--verde-escuro)}
+h2{font-weight:900;font-size:24px;line-height:1.05;text-transform:uppercase;margin:4px 0 10px}
+h2 em{font-style:normal;color:var(--verde)}
+.texto p{font-size:15.5px;line-height:1.5;margin-bottom:10px;font-weight:700}
+.fonte{font-size:12.5px;color:#555;margin:6px 0 12px}
+.aviso{background:var(--amarelo);border-radius:12px;padding:10px 12px;font-size:13.5px;margin:10px 0}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.peca{background:#fff;border-radius:16px;padding:14px;margin:10px 0;border:2px dashed var(--verde)}
+.voltar{display:block;background:none;border:0;padding:0 0 8px;color:var(--verde-escuro);font-weight:800}
+.marcador{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--verde);border:3px solid #fff;box-shadow:0 2px 4px rgba(0,0,0,.35);display:grid;place-items:center}
+.marcador span{transform:rotate(45deg);color:#fff;font:900 13px Montserrat}
+.marcador.perto{background:var(--vermelho)}
+.eu{width:18px;height:18px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 6px rgba(26,115,232,.25)}
+footer{font-size:11.5px;color:#555;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="faixa"><i></i><i></i><i></i></div>
+<header>
+  <img src="/logo-redonda.png" alt="Igarassu Ordinário">
+  <div><h1>Tour pelo <b>Sítio Histórico</b></h1><span class="selo">Protótipo · em construção</span></div>
+</header>
+<div id="mapa" role="application" aria-label="Mapa do Sítio Histórico de Igarassu"></div>
+<section class="painel" id="painel" aria-live="polite"></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+// Pontos do tour. Coordenadas: OpenStreetMap. Texto só com fonte; o que ainda não foi apurado fica marcado.
+const PONTOS = [
+  { id:'cosme-damiao', nome:'Igreja dos Santos *Cosme e Damião*', curto:'A igreja mais antiga do Brasil em funcionamento', lat:-7.8338417, lon:-34.9061321,
+    texto:['Tu tá diante da igreja mais antiga do Brasil ainda em funcionamento, segundo o Iphan. Ela nasceu de uma capela erguida aos Santos Cosme e Damião em 1535, o ano em que começou o povoado de Igarassu.',
+           'Foi tombada pelo Iphan em 1951 e tem missa toda semana até hoje. No dia 27 de setembro, dia dos padroeiros, a cidade faz festa e aniversário juntos.',
+           'Olha pra cima: é a torre dela que aparece na logo do Igarassu Ordinário.'],
+    fonte:'Iphan (apuração da matéria #883 do Igarassu Ordinário)', materia:'/m/883' },
+  { id:'museu', nome:'Museu Histórico de *Igarassu*', curto:'Dentro do museu, cada peça tem o seu QR', lat:-7.8339764, lon:-34.9063739,
+    texto:['Aqui o GPS dá lugar ao QR code: ao lado de cada peça do acervo vai ter uma plaquinha do Igarassu Ordinário. A pessoa aponta a câmera e abre a história daquela peça.'],
+    emApuracao:'A história do museu e do acervo vai ser escrita junto com a equipe do museu.', museu:true },
+  { id:'santo-antonio', nome:'Convento de *Santo Antônio*', curto:'Fundado em 1588 pelos franciscanos', lat:-7.8324696, lon:-34.9049625,
+    texto:['O convento foi fundado em 1588, nos primeiros anos dos franciscanos no Brasil. A igreja que a gente vê hoje foi construída entre 1662 e 1664, e o claustro entre 1689 e 1691.',
+           'Repara nos azulejos, inspirados em gravuras europeias, e no forro pintado. O conjunto é tombado pelo Iphan desde 17 de maio de 1938, com todo o acervo.'],
+    fonte:'iPatrimônio, com dados do Iphan' },
+  { id:'livramento', nome:'Igreja do *Livramento*', curto:'Igreja de Nossa Senhora do Livramento', lat:-7.8332109, lon:-34.9067514,
+    emApuracao:'A história desta igreja está sendo apurada nas fontes oficiais (Iphan, Fundarpe, paróquia).' },
+  { id:'conceicao', nome:'Igreja da *Conceição*', curto:'Igreja de Nossa Senhora da Conceição', lat:-7.8343313, lon:-34.9064754,
+    emApuracao:'A história desta igreja está sendo apurada nas fontes oficiais (Iphan, Fundarpe, paróquia).' },
+];
+const FORA = { nome:'Igreja do *Pasmado*', curto:'Na beira da BR-101: a capela de 1821 que ficou quando a vila sumiu', materia:'/m/890' };
+const PECA_EXEMPLO = { nome:'Peça de *exemplo*', texto:['É assim que vai abrir a página de cada peça quando a pessoa apontar a câmera para o QR da plaquinha: foto, nome, a história em linguagem simples e um botão para ouvir.',
+  'O texto de cada peça vai ser escrito e revisado junto com a equipe do museu, só com informação conferida.'] };
+const RAIO = 45; // metros: dentro disso, o ponto abre sozinho
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const titulo = (s) => esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>');
+const plano = (s) => s.replace(/\*/g, '');
+let eu = null, marcadorEu = null, abertoSozinho = new Set(), gpsEstado = 'off';
+
+const mapa = L.map('mapa', { zoomControl:false, attributionControl:true }).setView([-7.8334, -34.9060], 17);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom:19, attribution:'© OpenStreetMap' }).addTo(mapa);
+const marcadores = PONTOS.map((p, i) => {
+  const m = L.marker([p.lat, p.lon], { icon:L.divIcon({ className:'', html:`<div class="marcador" id="mk-${p.id}"><span>${i + 1}</span></div>`, iconSize:[30,30], iconAnchor:[15,30] }) }).addTo(mapa);
+  m.on('click', () => { location.hash = 'p/' + p.id; });
+  return m;
+});
+const enquadrar = () => { mapa.invalidateSize(); mapa.fitBounds(L.latLngBounds(PONTOS.map((p) => [p.lat, p.lon])).pad(0.15)); };
+enquadrar(); window.addEventListener('load', enquadrar);
+
+function metros(a, b) {
+  const R = 6371000, r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+const fmtDist = (m) => m < 1000 ? `${Math.round(m / 5) * 5} m` : `${(m / 1000).toFixed(1).replace('.', ',')} km`;
+
+function falar(textos) {
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(textos.join(' '));
+    u.lang = 'pt-BR'; u.rate = 1;
+    speechSynthesis.speak(u);
+  } catch (e) { /* navegador sem voz: o texto continua na tela */ }
+}
+
+function cabecalhoGps() {
+  const txt = gpsEstado === 'ok' ? 'GPS ligado: quando tu chegar perto de um ponto, ele abre sozinho.'
+    : gpsEstado === 'negado' ? 'Sem GPS: toca num ponto da lista ou do mapa.'
+    : gpsEstado === 'erro' ? 'Não deu pra achar tua localização. Toca num ponto da lista.'
+    : 'Liga o GPS pra o tour te acompanhar pelo Sítio Histórico.';
+  const botao = gpsEstado === 'off' ? '<button class="btn-verde" id="ligar">Ligar GPS</button>' : '';
+  return `<div class="gps ${gpsEstado === 'ok' ? 'ok' : ''}"><span class="bola"></span><span>${txt}</span></div>${botao}`;
+}
+
+function telaLista() {
+  const linhas = PONTOS.map((p, i) => {
+    const d = eu ? metros(eu, p) : null;
+    return `<button class="ponto ${d !== null && d < RAIO ? 'perto' : ''}" data-id="${p.id}"><span class="num">${i + 1}</span><span>${titulo(plano(p.nome))}<small>${esc(p.curto)}</small></span>${d !== null ? `<span class="dist">${fmtDist(d)}</span>` : ''}</button>`;
+  }).join('');
+  $('#painel').innerHTML = `${cabecalhoGps()}<h2 style="margin-top:14px">O que ver <em>aqui</em></h2><div class="lista">${linhas}</div>
+    <div class="peca"><b>Fora do centro:</b> ${titulo(FORA.nome)}. ${esc(FORA.curto)}. <a href="${FORA.materia}">Ler a história</a></div>
+    <footer>Protótipo do Igarassu Ordinário. Tua localização fica só no teu celular: nada é enviado nem guardado. Mapa: © OpenStreetMap.</footer>`;
+  $('#painel').querySelectorAll('.ponto').forEach((b) => b.onclick = () => { location.hash = 'p/' + b.dataset.id; });
+  const l = $('#ligar'); if (l) l.onclick = ligarGps;
+}
+
+function telaPonto(p) {
+  const i = PONTOS.indexOf(p);
+  const d = eu ? `<span class="selo" style="background:#fff">${fmtDist(metros(eu, p))} de ti</span>` : '';
+  const corpo = (p.texto || []).map((t) => `<p>${esc(t)}</p>`).join('');
+  const apur = p.emApuracao ? `<div class="aviso">${esc(p.emApuracao)}</div>` : '';
+  const acoes = [
+    p.texto ? '<button class="btn-vermelho" id="ouvir">🔊 Ouvir</button>' : '',
+    p.museu ? '<a class="botao btn-verde" href="#museu/peca-exemplo">Ver exemplo de peça (QR)</a>' : '',
+    p.materia ? `<a class="botao btn-claro" href="${p.materia}">Matéria completa</a>` : '',
+  ].join('');
+  $('#painel').innerHTML = `<button class="voltar" id="voltar">← Todos os pontos</button><div><span class="selo">Ponto ${i + 1} de ${PONTOS.length}</span> ${d}</div>
+    <h2>${titulo(p.nome)}</h2><div class="texto">${corpo}</div>${apur}${p.fonte ? `<p class="fonte">Fonte: ${esc(p.fonte)}</p>` : ''}<div class="acoes">${acoes}</div>`;
+  $('#voltar').onclick = () => { location.hash = ''; };
+  const o = $('#ouvir'); if (o) o.onclick = () => falar([plano(p.nome) + '.', ...p.texto]);
+  mapa.invalidateSize(); mapa.flyTo([p.lat, p.lon], 18, { duration:.6 });
+}
+
+function telaPeca() {
+  $('#painel').innerHTML = `<button class="voltar" id="voltar">← Voltar ao museu</button><span class="selo">Museu · aberto pelo QR</span>
+    <h2>${titulo(PECA_EXEMPLO.nome)}</h2><div class="texto">${PECA_EXEMPLO.texto.map((t) => `<p>${esc(t)}</p>`).join('')}</div>
+    <div class="aviso">Isto é uma demonstração. Nenhuma informação do acervo foi publicada ainda.</div>
+    <div class="acoes"><button class="btn-vermelho" id="ouvir">🔊 Ouvir</button></div>`;
+  $('#voltar').onclick = () => { location.hash = 'p/museu'; };
+  const m = PONTOS.find((x) => x.id === 'museu'); mapa.invalidateSize(); mapa.flyTo([m.lat, m.lon], 18, { duration:.6 });
+  $('#ouvir').onclick = () => falar(PECA_EXEMPLO.texto);
+}
+
+function rota() {
+  const h = location.hash.slice(1);
+  if (h.startsWith('p/')) { const p = PONTOS.find((x) => x.id === h.slice(2)); if (p) return telaPonto(p); }
+  if (h.startsWith('museu/')) return telaPeca();
+  telaLista();
+}
+
+function ligarGps() {
+  if (!('geolocation' in navigator)) { gpsEstado = 'erro'; return rota(); }
+  navigator.geolocation.watchPosition((pos) => {
+    eu = { lat:pos.coords.latitude, lon:pos.coords.longitude };
+    gpsEstado = 'ok';
+    if (!marcadorEu) marcadorEu = L.marker([eu.lat, eu.lon], { icon:L.divIcon({ className:'', html:'<div class="eu"></div>', iconSize:[18,18], iconAnchor:[9,9] }), zIndexOffset:1000 }).addTo(mapa);
+    else marcadorEu.setLatLng([eu.lat, eu.lon]);
+    let perto = null;
+    for (const p of PONTOS) {
+      const d = metros(eu, p);
+      const el = document.getElementById('mk-' + p.id); if (el) el.classList.toggle('perto', d < RAIO);
+      if (d < RAIO && (!perto || d < metros(eu, perto))) perto = p;
+    }
+    if (perto && !abertoSozinho.has(perto.id)) {
+      abertoSozinho.add(perto.id);
+      try { navigator.vibrate && navigator.vibrate(200); } catch (e) {}
+      location.hash = 'p/' + perto.id;
+    } else if (!location.hash) telaLista();
+  }, (err) => { gpsEstado = err.code === 1 ? 'negado' : 'erro'; rota(); }, { enableHighAccuracy:true, maximumAge:5000, timeout:20000 });
+}
+
+window.addEventListener('hashchange', rota);
+rota();
+}
+</script>
+</body>
+</html>

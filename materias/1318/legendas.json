@@ -1,0 +1,16 @@
+{
+  "selo": "Conto de Natal",
+  "titulo": "O desenho e o Monjope de *verdade*",
+  "fotos": [
+    { "arquivo": "capa-do-disco.jpg", "alt": "Capa verde em forma de disco de vinil com o título Conto Igarassuense de Natal, No Engenho Monjope, bandeirolas, estrelas e um sino no selo do disco", "legenda": "A capa do disco, que abre o vídeo." },
+    { "arquivo": "quadro-tiburcio.jpg", "alt": "Desenho de um homem de terno branco, chapéu e bigode em frente a uma casa-grande de dois andares com arcos, capela ao lado e canavial na frente", "legenda": "Seu Tibúrcio Mão-de-Vaca, personagem inventado, diante da casa-grande desenhada a partir das fotos de época." },
+    { "arquivo": "quadro-sino.jpg", "alt": "Desenho noturno de um sino grande pendurado num cavalete de madeira coberto, ao lado de uma capela com andaimes", "legenda": "O sino no cavalete, ao lado da torre em obras: o fio da história." },
+    { "arquivo": "quadro-pastoril.jpg", "alt": "Desenho de meninas de vestido azul e vermelho dançando pastoril com pandeiros em frente à casa-grande, e um menino descalço dançando no meio", "legenda": "O pastoril do cordão azul e do encarnado, na cena do Natal que passou." },
+    { "arquivo": "acervo-1925.jpg", "alt": "Fotografia antiga em preto e branco de dezenas de pessoas, adultos e crianças, posando em frente a uma capela, com a anotação à mão Recordação do dia 31 de maio de 1925, Engenho Monjope", "legenda": "\"Recordação do dia 31 de maio de 1925, Engenho Monjope\", diz a anotação. No canto esquerdo, o sino aparece pendurado num cavalete. Acervo Jorge Barretto." },
+    { "arquivo": "acervo-casa-grande-carro.jpg", "alt": "Fotografia antiga em preto e branco de um sobrado com quatro arcos no térreo e varanda de ferro com pessoas, cerca branca na frente e um carro antigo estacionado", "legenda": "A casa-grande com um carro de época na frente. Foi dessa foto que saiu o carro do conto. Acervo Jorge Barretto." },
+    { "arquivo": "acervo-capela-casa-grande.jpg", "alt": "Fotografia em preto e branco de uma capela branca com torre sineira ao lado de um sobrado com arcos, já com plantas crescendo nas paredes e no telhado", "legenda": "A capela, já com a torre, e a casa-grande. É a foto que aparece no fim do vídeo. Acervo Jorge Barretto." },
+    { "arquivo": "acervo-rotulo-monjopina.jpg", "alt": "Rótulo antigo colorido da aguardente Monjopina, a rainha das aguardentes de cana, Engenho Monjope, com o desenho de um homem de chapéu e lenço vermelho segurando um cálice", "legenda": "Rótulo da aguardente Monjopina, com a grafia antiga \"Iguarassú\". As cores e o pontilhado da impressão foram parar nos cenários. Acervo Jorge Barretto." },
+    { "arquivo": "acervo-rotulo-hidromel.jpg", "alt": "Rótulo antigo verde-água e amarelo do Hidromel de Monjope, com um desenho oval da capela, da casa-grande e da fábrica com chaminé cercadas de canavial", "legenda": "Rótulo do Hidromel de Monjope, com a vista da capela, da casa-grande e da fábrica. Acervo Jorge Barretto." }
+  ],
+  "credito": "Desenhos: Igarassu Ordinário · Fotos e rótulos antigos: acervo Jorge Barretto"
+}

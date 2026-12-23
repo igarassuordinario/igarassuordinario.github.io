@@ -1,0 +1,37 @@
+{
+  "selo": "Pra ver e estudar",
+  "titulo": "O mapa, a linha do tempo e *as 32 cidades*",
+  "fotos": [
+    {
+      "arquivo": "mapa-original-isaac-melo-museu.jpg",
+      "alt": "Foto de mapa de Pernambuco mostrando em cores os territórios que pertenceram a Igarassu e os anos de emancipação.",
+      "legenda": "Mapa \"Territórios que pertenceram a Igarassu com ano de emancipação\", de Isaac Melo, exposto no Museu de Igarassu."
+    },
+    {
+      "arquivo": "mapa-emancipacoes-redesenhado.jpg",
+      "alt": "Mapa redesenhado nas cores do Igarassu Ordinário com as áreas de Limoeiro, Nazaré, Paudalho, Paulista/Abreu e Lima, Itamaracá, Itapissuma, Araçoiaba e Igarassu hoje.",
+      "legenda": "Redesenho aproximado feito pelo Igarassu Ordinário com base no mapa de Isaac Melo / Museu de Igarassu. Os contornos são aproximados."
+    },
+    {
+      "arquivo": "linha-do-tempo-emancipacoes.jpg",
+      "alt": "Linha do tempo com as sete emancipações: Limoeiro 1812, Nazaré 1833, Paudalho 1879, Paulista e Abreu e Lima 1935, Itamaracá 1962, Itapissuma 1982 e Araçoiaba 1995, com as leis e datas de instalação.",
+      "legenda": "As sete emancipações, com os anos do mapa e as leis e datas de instalação registradas pelo IBGE."
+    },
+    {
+      "arquivo": "as-32-cidades.jpg",
+      "alt": "Lista numerada das 32 cidades de hoje que ficam nas áreas que pertenceram a Igarassu, com as cores de cada emancipação.",
+      "legenda": "As 32 cidades de hoje, com os números e as cores do mapa de Isaac Melo."
+    },
+    {
+      "arquivo": "tudo-isso-era-igarassu.jpg",
+      "alt": "Mapa em amarelo com todo o território antigo de Igarassu e a frase Tudo isso aqui era Igarassu.",
+      "legenda": "\"Tudo isso aqui era Igarassu\": a capa do vídeo animado do Igarassu Ordinário."
+    },
+    {
+      "arquivo": "igarassu-hoje.jpg",
+      "alt": "Mapa com zoom no tamanho atual de Igarassu e os vizinhos Araçoiaba, Itapissuma, Ilha de Itamaracá e Abreu e Lima.",
+      "legenda": "Hoje, Igarassu é esse pedacinho, mas é mãe de 32 cidades."
+    }
+  ],
+  "credito": "Mapa original: Isaac Melo, Museu de Igarassu. Redesenho, linha do tempo e animação: Igarassu Ordinário. Leis e datas: IBGE."
+}
