@@ -1,8 +1,14 @@
-*Por Igarassu Ordinário · com informações de postagens dos vereadores Maguila, Son Albuquerque e Maria Arruda*
+*Por Igarassu Ordinário · com informações da Câmara de Igarassu e de postagens dos vereadores Maguila, Son Albuquerque e Maria Arruda*
 
 Muro, casa e hotel colados na areia de **Mangue Seco**? Um projeto na Câmara de Igarassu quer proibir. Quem conta é o vereador **Maguila**, presidente da Casa e autor da proposta.
 
-> O projeto foi apresentado, mas ainda não é lei. A postagem não diz quando será a votação.
+> O projeto foi apresentado, mas ainda não é lei. Nem a postagem nem o sistema da Câmara informam a data da votação.
+
+## *Atualização* de sexta (25)
+
+O projeto já aparece no sistema oficial da Câmara, com data de apresentação de **22 de dezembro**. O registro confirma o que o vereador contou: proteção da orla, proibição de obras particulares e exceção só para o programa de urbanização da prefeitura.
+
+Há uma diferença sobre quem assina. A descrição do projeto termina com "Autor: Poder Executivo", ou seja, a prefeitura, mas o campo de autoria traz o nome de Maguila. O texto completo ainda não foi anexado, e não há votação registrada.
 
 ## O que o projeto *proíbe*
 
@@ -38,10 +44,10 @@ Maguila também publicou a resposta da SPU, a superintendência que cuida do pat
 - a data da votação;
 - a posição da prefeitura.
 
-Até a manhã desta quinta (24), o projeto não aparecia na nossa consulta ao sistema oficial da Câmara. Por isso, tudo aqui é a versão dos vereadores.
+Sem o texto completo no sistema, os detalhes continuam sendo a versão dos vereadores.
 
 ## Onde *conferir*
 
-As postagens estão nos perfis @maguilaigarassu, @sonalbuquerque.vereador e @arrudajmaria. Quando o texto entrar no sistema da Câmara, ele aparece em sapl.igarassu.pe.leg.br.
+As postagens estão nos perfis @maguilaigarassu, @sonalbuquerque.vereador e @arrudajmaria. O registro do projeto está no [sistema da Câmara](https://sapl.igarassu.pe.leg.br/materia/18856).
 
 Tu frequenta Mangue Seco? Conta pra gente o que a praia mais precisa.
