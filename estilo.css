@@ -402,7 +402,7 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 /* Busca: no celular o resultado vem antes das categorias, senão some para baixo da tela */
 .busca .pagefind-ui__search-clear { border: 0; }
 #talvez { margin-top: 1.25rem; }
-.busca.sem-resultado .pagefind-ui__filter-panel { display: none; }
+.busca.sem-resultado .pagefind-ui__filter-panel { display: none !important; }
 #talvez li { margin: 0.7rem 0; }
 #talvez a { font-weight: 700; }
 @media (max-width: 760px) {
