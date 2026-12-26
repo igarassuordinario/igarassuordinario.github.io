@@ -398,3 +398,17 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 @media (max-width: 560px) { .sobre .numeros strong { min-width: 5.6em; } .tabela-precos li { padding-right: 6em; } .tabela-precos b { font-size: 1.1rem; right: 14px; } }
 .sobre .anuncie-botoes a { text-decoration: none; }
 .sobre .anuncie-botoes .botao-chamada { color: var(--branco); }
+
+/* Busca: no celular o resultado vem antes das categorias, senão some para baixo da tela */
+.busca .pagefind-ui__search-clear { border: 0; }
+#talvez { margin-top: 1.25rem; }
+.busca.sem-resultado .pagefind-ui__filter-panel { display: none; }
+#talvez li { margin: 0.7rem 0; }
+#talvez a { font-weight: 700; }
+@media (max-width: 760px) {
+  .capa-busca { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+  .busca .pagefind-ui__drawer { display: flex; flex-direction: column; gap: 1.25rem; }
+  .busca .pagefind-ui__drawer.pagefind-ui__hidden { display: none; }
+  .busca .pagefind-ui__results-area { order: 1; width: 100%; min-width: 0; margin-top: 0; }
+  .busca .pagefind-ui__filter-panel { order: 2; width: 100%; min-width: 0; }
+}

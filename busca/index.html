@@ -69,7 +69,7 @@ src="https://www.facebook.com/tr?id=1327932479490670&ev=PageView&noscript=1"
 </header>
 <main id="conteudo">
 
-<section class="materia-capa fundo-pontos">
+<section class="materia-capa fundo-pontos capa-busca">
   <div class="largura">
     <span class="selo">Busca ordinária</span>
     <h1>Procura aí o que <em class="chave">tu quer</em></h1>
@@ -78,6 +78,7 @@ src="https://www.facebook.com/tr?id=1327932479490670&ev=PageView&noscript=1"
 <div class="largura-estreita busca">
   <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
   <div id="busca"></div>
+  <div id="talvez" hidden><p><strong>Talvez tu tava procurando:</strong></p><ul></ul></div>
   <noscript><p>A busca precisa de JavaScript ligado no navegador.</p></noscript>
   <script src="/pagefind/pagefind-ui.js"></script>
   <script>
@@ -87,7 +88,29 @@ src="https://www.facebook.com/tr?id=1327932479490670&ev=PageView&noscript=1"
         translations: { placeholder: 'Ex.: água, Cruz de Rebouças, praça…', zero_results: 'Nada encontrado para [SEARCH_TERM]. Tenta outra palavra.', many_results: '[COUNT] matérias com [SEARCH_TERM]', one_result: '1 matéria com [SEARCH_TERM]', load_more: 'Ver mais', clear_search: 'Limpar', filters_label: 'Categorias' }
       });
       var q = new URLSearchParams(location.search).get('q');
-      if (q) { var i = document.querySelector('#busca input'); if (i) { i.value = q; i.dispatchEvent(new Event('input')); } }
+      var campo = document.querySelector('#busca input');
+      if (q && campo) { campo.value = q; campo.dispatchEvent(new Event('input')); }
+      // Nada encontrado com a frase inteira (nome digitado errado, palavra a mais): procura palavra por palavra.
+      var caixa = document.getElementById('talvez'), espera, vez = 0;
+      if (campo) campo.addEventListener('input', function () {
+        clearTimeout(espera); vez++; caixa.hidden = true; caixa.parentNode.classList.remove('sem-resultado');
+        var minha = vez, palavras = campo.value.trim().split(/\s+/).filter(function (w) { return w.length > 3; });
+        if (!palavras.length) return;
+        espera = setTimeout(async function () {
+          try {
+            var pf = await import('/pagefind/pagefind.js');
+            if ((await pf.search(campo.value)).results.length || minha !== vez) return;
+            caixa.parentNode.classList.add('sem-resultado');
+            var achados = {};
+            for (var w of palavras) for (var r of (await pf.search(w)).results.slice(0, 4)) achados[r.id] = r;
+            var dados = await Promise.all(Object.values(achados).slice(0, 5).map(function (r) { return r.data(); }));
+            if (minha !== vez || !dados.length) return;
+            var lista = caixa.querySelector('ul'); lista.textContent = '';
+            dados.forEach(function (d) { var li = document.createElement('li'), l = document.createElement('a'); l.href = d.url; l.textContent = d.meta.title; li.appendChild(l); lista.appendChild(li); });
+            caixa.hidden = false;
+          } catch (e) {}
+        }, 700);
+      });
     });
   </script>
 </div>
