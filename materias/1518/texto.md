@@ -9,10 +9,12 @@ Quem pega ônibus vai sentir no bolso. A passagem do Grande Recife deve subir de
 - **Bilhete Único:** R$ 5,25
 - **VEM Comum:** R$ 4,95
 - **Estudante:** continua pagando meia
-- **Anel G:** R$ 3,50
+- **Anel G:** R$ 3,50; com o VEM Comum, o desconto de R$ 0,20 deixa em R$ 3,30
 - **Idosos e pessoas com deficiência:** a gratuidade continua
 
-As linhas opcionais também vão ter reajuste, pela inflação. Os valores delas ainda não saíram.
+As linhas opcionais também vão ter reajuste, de **4,82%**, pela inflação. Os valores finais delas ainda não saíram.
+
+O desconto do Anel G e o índice das opcionais estão na [Resolução nº 12/2026](https://www.granderecife.pe.gov.br/wp-content/uploads/2026/12/Resolucao-12-2026.pdf) do conselho, assinada na segunda (21).
 
 ## O peso no *fim do mês*
 
