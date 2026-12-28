@@ -92,6 +92,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- Botões ---------- */
 .botao { display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: 46px; padding: 0 22px; border-radius: 999px; background: var(--verde-escuro); color: var(--branco); font-weight: 800; font-size: 0.92rem; text-decoration: none; border: 0; transition: transform .15s, filter .15s; }
 .botao:hover { filter: brightness(1.08); transform: translateY(-1px); }
+/* botão nunca passa da largura de onde está (um e-mail comprido alargava a página inteira no celular estreito) */
+.botao { max-width: 100%; }
+/* botão com e-mail: a letra encolhe pra caber numa linha; se ainda assim não couber, quebra depois do @ */
+.botao-email { padding: 8px 16px; line-height: 1.25; font-size: clamp(0.76rem, 3.4vw, 0.92rem); overflow-wrap: anywhere; }
+@media (min-width: 901px) { .lateral .botao-email { font-size: 0.78rem; } }
 .botao-pequeno { min-height: 38px; padding: 0 18px; font-size: 0.85rem; }
 .botao-amarelo, .botao-claro { background: var(--amarelo); color: var(--escuro); }
 /* vermelho só no botão de chamada */
@@ -158,7 +163,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .em-breve-claro { align-self: flex-start; color: var(--branco); border: 2px solid rgba(255,255,255,.55); border-radius: 999px; padding: 8px 18px; }
 .bloco-anuncie { background: var(--creme); border: 2px dashed var(--amarelo); }
 .numeros li { display: flex; align-items: baseline; gap: 10px; padding: 8px 0; border-top: 1px solid var(--linha); font-size: 0.85rem; color: var(--texto-suave); font-weight: 700; }
-.numeros strong { font-size: 1.3rem; font-weight: 900; color: var(--verde-escuro); font-variant-numeric: tabular-nums; }
+.numeros strong { flex: none; white-space: nowrap; font-size: 1.3rem; font-weight: 900; color: var(--verde-escuro); font-variant-numeric: tabular-nums; }
 
 /* ---------- Matéria ---------- */
 .materia-capa { padding: 26px 0 36px; }
@@ -264,7 +269,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* ---------- Telas menores ---------- */
 @media (max-width: 900px) {
-  .portal { grid-template-columns: 1fr; gap: 36px; }
+  .portal { grid-template-columns: minmax(0, 1fr); gap: 36px; } /* minmax(0, …): o conteúdo não alarga a coluna além da tela */
   .lateral { position: static; }
   .abertura-linha { grid-template-columns: 1fr; gap: 28px; padding-top: 32px; padding-bottom: 36px; }
 }
@@ -333,6 +338,32 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 .busca .pagefind-ui__result-excerpt { color: var(--texto-suave); }
 .busca mark { background: var(--amarelo); color: var(--escuro); padding: 0 2px; }
 @media (max-width: 720px) { .topo-busca { margin-left: auto; margin-right: 10px; } }
+/* O topo nunca passa da largura da tela: a lupa não amassa e o botão do Instagram não cola na borda */
+.topo-busca { flex: none; }
+/* celular estreito (menos de 390 px) */
+@media (max-width: 389px) {
+  .topo-linha { gap: 10px; }
+  .topo-busca { margin-right: 0; }
+}
+/* bem estreito (320 px, ou iPhone com zoom de tela) */
+@media (max-width: 359px) {
+  .topo-linha { gap: 8px; }
+  .logo { gap: 8px; }
+  .logo-redonda, .topo .logo-marca { width: 34px; height: 34px; }
+  .logo-texto { font-size: 0.86rem; }
+  .topo-busca { width: 36px; height: 36px; }
+  .topo .botao-pequeno { padding: 0 12px; font-size: 0.78rem; }
+}
+/* tablet em pé e celular deitado: o menu aperta pra caber; onde nem assim cabe, some (como no celular) */
+@media (min-width: 721px) and (max-width: 920px) {
+  .topo-linha { gap: 14px; }
+  .menu { gap: 16px; }
+  .menu a { font-size: 0.85rem; }
+}
+@media (min-width: 721px) and (max-width: 760px) {
+  .menu { display: none; }
+  .topo-busca { margin-left: auto; }
+}
 
 /* Painel (só no Mac) usa o mesmo topo */
 .topo .botao-contorno { color: var(--branco); border-color: rgba(255,255,255,.7); }
@@ -423,6 +454,28 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 .manchete.com-boneco { position: relative; }
 .abertura .manchete.com-boneco { margin-top: 72px; }
 .boneco-espia { position: absolute; right: 30px; bottom: calc(100% - 12px); width: 156px; }
+
+/* início com "bonecoNoTitulo": ele fica debruçado em cima da palavra JEITO, dando tchau (no lugar do que espia).
+   O título quebra sempre nas mesmas 3 linhas (.tl) e o boneco fica preso ao fim da 2ª (.tl-apoio, um ponto sem
+   tamanho na linha de base). Tudo dele é medido em "em" do título, então cresce junto com a letra: é a mesma
+   cena no celular e no computador. --ft é o tamanho da letra: o maior em que a linha mais comprida
+   ("IGARASSU DO JEITO", 10,77em) cabe na coluna, com uma folguinha (por isso o 11). Números medidos para a
+   frase de LINHAS_TITULO_BONECO (paginas.ts). O overflow-x é só garantia: se um dia uma linha passar da tela
+   (página traduzida pelo navegador, fonte diferente), ela é cortada em vez de fazer a página escorregar pro lado. */
+.abertura.titulo-boneco { --ft: min(calc((100vw - 32px) / 11), max(2rem, 5vw)); overflow-x: clip; }
+.abertura.titulo-boneco .abertura-titulo { font-size: var(--ft); }
+.abertura.titulo-boneco .tl { display: block; white-space: nowrap; }
+.tl-apoio { display: inline-block; position: relative; width: 0; height: 0; vertical-align: baseline; }
+/* a base do desenho (o traço de baixo) encosta no topo das letras: 0,68em acima da linha de base */
+.boneco-titulo { position: absolute; right: -0.345em; bottom: 0.68em; height: 3.24em; }
+/* o cabelo passa 2,03em acima do título: sobra sempre uns 14 px entre ele e o topo verde */
+.abertura.titulo-boneco .abertura-texto { padding-top: max(0px, calc(var(--ft) * 2.03 - 55px)); }
+@media (min-width: 901px) {
+  /* no computador as duas colunas ficam iguais, pra frase caber em 3 linhas com a letra grande */
+  .abertura.titulo-boneco { --ft: min(2.95rem, calc((min(100vw, 1120px) - 80px) / 22)); }
+  .abertura.titulo-boneco .abertura-linha { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .abertura.titulo-boneco .abertura-texto { padding-top: max(0px, calc(var(--ft) * 2.03 - 67px)); }
+}
 
 /* capas das páginas fixas: busto encostado na borda de baixo da capa */
 .materia-capa.com-boneco .largura { position: relative; }
