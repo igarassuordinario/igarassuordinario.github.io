@@ -30,7 +30,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fontes/montserrat-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/estilo.css?v=33da2310">
 <link rel="alternate" type="application/rss+xml" title="Igarassu Ordinário" href="/feed.xml">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Igaracup começa: bola rolando no futebol de base em Igarassu","description":"A Prefeitura anunciou nesta segunda (14) o início do Igaracup, competição de futebol de base que, segundo ela, já revelou 11 atletas para o futebol profissional.","url":"https://igarassuordinario.com.br/materia/912-igaracup-comeca-bola-rolando-no-futebol-de-base-em-igarassu/","mainEntityOfPage":"https://igarassuordinario.com.br/materia/912-igaracup-comeca-bola-rolando-no-futebol-de-base-em-igarassu/","datePublished":"2026-12-15T17:13:30-03:00","dateModified":"2026-12-15T17:13:30-03:00","image":["https://igarassuordinario.com.br/materia/912-igaracup-comeca-bola-rolando-no-futebol-de-base-em-igarassu/compartilhar.png"],"articleSection":"Cultura e Eventos","inLanguage":"pt-BR","contentLocation":{"@type":"City","name":"Igarassu","sameAs":"https://pt.wikipedia.org/wiki/Igarassu","containedInPlace":{"@type":"State","name":"Pernambuco","containedInPlace":{"@type":"Country","name":"Brasil"}}},"about":{"@type":"City","name":"Igarassu","sameAs":"https://pt.wikipedia.org/wiki/Igarassu","containedInPlace":{"@type":"State","name":"Pernambuco","containedInPlace":{"@type":"Country","name":"Brasil"}}},"author":{"@type":"Person","@id":"https://igarassuordinario.com.br/autor/bruno-rodrigues-martins/#pessoa","name":"Bruno Rodrigues Martins","url":"https://igarassuordinario.com.br/autor/bruno-rodrigues-martins/","jobTitle":"Responsável e editor do Igarassu Ordinário","worksFor":{"@id":"https://igarassuordinario.com.br/#organizacao"}},"publisher":{"@type":"NewsMediaOrganization","@id":"https://igarassuordinario.com.br/#organizacao","name":"Igarassu Ordinário","url":"https://igarassuordinario.com.br/","logo":{"@type":"ImageObject","url":"https://igarassuordinario.com.br/logo-600.jpg","width":600,"height":600},"alternateName":["Igarassu Ordinario","@igarassuordinarioo"],"description":"Notícia, serviço e o dia a dia de Igarassu e do Litoral Norte de Pernambuco, sem enrolação.","address":{"@type":"PostalAddress","addressLocality":"Igarassu","addressRegion":"PE","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Igarassu","sameAs":"https://pt.wikipedia.org/wiki/Igarassu","containedInPlace":{"@type":"State","name":"Pernambuco","containedInPlace":{"@type":"Country","name":"Brasil"}}},"knowsAbout":["Igarassu","Notícias de Igarassu","História de Igarassu","Litoral Norte de Pernambuco"],"publishingPrinciples":"https://igarassuordinario.com.br/sobre/","ethicsPolicy":"https://igarassuordinario.com.br/sobre/#como-a-gente-trabalha","verificationFactCheckingPolicy":"https://igarassuordinario.com.br/sobre/#como-a-gente-trabalha","correctionsPolicy":"https://igarassuordinario.com.br/correcoes/","actionableFeedbackPolicy":"https://igarassuordinario.com.br/sobre/#fala-com-a-gente","masthead":"https://igarassuordinario.com.br/sobre/#expediente","ownershipFundingInfo":"https://igarassuordinario.com.br/sobre/#quem-mantem","founder":{"@id":"https://igarassuordinario.com.br/autor/bruno-rodrigues-martins/#pessoa"},"legalName":"66.987.274 Bruno Rodrigues Martins","taxID":"66.987.274/0001-24","email":"contato@igarassuordinario.com.br","sameAs":["https://www.instagram.com/igarassuordinarioo/","https://www.facebook.com/igarassuordinarioo","https://www.tiktok.com/@igarassuordinarioo","https://www.threads.com/@igarassuordinarioo","https://www.youtube.com/@igarassuordinario","https://whatsapp.com/channel/0029VbEEV2SJP20v23supl1Q"]},"isBasedOn":"https://www.instagram.com/reel/Dg8TiDRRFtV/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Igarassu Ordinário: notícias de Igarassu","item":"https://igarassuordinario.com.br/"},{"@type":"ListItem","position":2,"name":"Cultura e Eventos em Igarassu","item":"https://igarassuordinario.com.br/categoria/cultura-e-eventos/"},{"@type":"ListItem","position":3,"name":"Igaracup começa: bola rolando no futebol de base em Igarassu","item":"https://igarassuordinario.com.br/materia/912-igaracup-comeca-bola-rolando-no-futebol-de-base-em-igarassu/"}]}]</script>
 <!-- Meta Pixel Code -->
@@ -155,7 +155,7 @@ fbq('track', 'ViewContent', {
 </article></div></div>
   </article>
   <aside class="lateral">
-  <section class="bloco bloco-tempo" id="tempo" hidden aria-live="polite">
+  <section class="bloco bloco-tempo com-boneco" id="tempo" hidden aria-live="polite" data-boneco="/boneco/tempo-" data-boneco-tam="510x702">
     <span class="selo">Tempo em Igarassu</span>
     <div class="tempo-linha"><span class="tempo-icone" aria-hidden="true"></span><strong class="tempo-agora"></strong><span class="tempo-desc"></span></div>
     <p class="tempo-dia"></p>
@@ -170,13 +170,20 @@ if(!d||!d.current||!d.daily)return;var t=tipo(d.current.weather_code);if(d.curre
 el.querySelector('.tempo-icone').textContent=t[0];el.querySelector('.tempo-agora').textContent=Math.round(d.current.temperature_2m)+'°';
 el.querySelector('.tempo-desc').textContent=t[1];
 var ch=d.daily.precipitation_probability_max[0];
-el.querySelector('.tempo-dia').textContent='Hoje: mín. '+Math.round(d.daily.temperature_2m_min[0])+'° · máx. '+Math.round(d.daily.temperature_2m_max[0])+'°'+(ch!=null?' · chance de chuva '+ch+'%':'');
+var pd=el.querySelector('.tempo-dia'),l1='Hoje: mín. '+Math.round(d.daily.temperature_2m_min[0])+'° · máx. '+Math.round(d.daily.temperature_2m_max[0])+'°',l2=ch!=null?'chance de chuva '+ch+'%':'';
+function simples(){pd.textContent=l1+(l2?' · '+l2:'');}
+var base=el.getAttribute('data-boneco');
+if(base){var c=d.current.weather_code,v=((c>=51&&c<=67)||(c>=80&&c<=82)||c>=95)?'chuva':Math.round(d.current.temperature_2m)<24?'frio':(c===0&&d.current.is_day!==0)?'praia':'padrao';
+pd.textContent='';[l1,l2].forEach(function(x,i){if(!x)return;var s=document.createElement('span');s.className=i?'tempo-chuva':'tempo-mm';s.textContent=x.replace(/\. (?=\d)/g,'.\u00a0').replace('° ·','°\u00a0·').replace(/ (?=\d+%)/,'\u00a0');pd.appendChild(s);});
+var m=el.getAttribute('data-boneco-tam').split('x'),b=new Image();b.className='boneco boneco-tempo';b.alt='';b.setAttribute('aria-hidden','true');b.width=+m[0];b.height=+m[1];
+b.onerror=function(){if(b.parentNode)b.parentNode.removeChild(b);el.classList.remove('com-boneco');el.removeAttribute('data-clima');simples();};b.src=base+v+'.svg';el.appendChild(b);el.setAttribute('data-clima',v);}
+else simples();
 el.hidden=false;}).catch(function(){});
 })();</script>
 
-  <section class="bloco bloco-verde fundo-pontos com-boneco" id="whatsapp">
+  <section class="bloco bloco-verde fundo-pontos" id="whatsapp">
     <div class="bloco-cabeca"><div><h2>Resumo do dia no WhatsApp</h2>
-    <p>Todo dia de manhã, as notícias de Igarassu num resumo só, direto no teu zap.</p></div><img class="boneco boneco-zap" src="/boneco/celular.svg" alt="" aria-hidden="true" width="470" height="612" loading="lazy" decoding="async"></div>
+    <p>Todo dia de manhã, as notícias de Igarassu num resumo só, direto no teu zap.</p></div></div>
     <a class="botao botao-claro" href="https://whatsapp.com/channel/0029VbEEV2SJP20v23supl1Q" target="_blank" rel="noopener">Seguir o canal →</a>
     <p class="dica-sino">Depois de seguir, toca no 🔔 do canal pra ligar o aviso.</p>
     <a class="link-resumo" href="/resumo/">Ver o resumo de hoje</a>

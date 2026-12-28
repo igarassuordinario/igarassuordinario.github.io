@@ -487,6 +487,35 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 .boneco-zap { flex: none; width: 82px; margin: 0 6px -34px 0; }
 .bloco-verde.com-boneco .botao { position: relative; z-index: 1; }
 
+/* caixinha do tempo com "bonecoNoTempo": ele fica no canto de baixo, à direita, encostado na borda da caixa, vestido
+   conforme o tempo de agora (o script da caixinha escolhe o desenho: /boneco/tempo-padrao|praia|chuva|frio.svg; os
+   quatro têm o mesmo tamanho, 510×702, e são cortados acima da barra da camisa, pra o corpo sumir na borda de baixo).
+   O lado direito da caixa fica reservado pra ele (padding-right = distância da borda + largura do desenho + folga);
+   só o selo pode passar por cima da reserva, porque fica acima do desenho. A descrição desce pra baixo da temperatura
+   e a chance de chuva ganha uma linha só dela, pra nada quebrar feio na coluna estreita.
+   min-height = fim do selo (47 px) + altura do boneco + borda: se a previsão vier sem a chance de chuva (uma linha a
+   menos), a caixa não encolhe a ponto de a cabeça dele (ou o guarda-chuva) subir pra faixa do selo. */
+.bloco-tempo.com-boneco { position: relative; overflow: hidden; padding-right: 122px; min-height: 198px; }
+.bloco-tempo.com-boneco .selo { margin-right: -100px; }
+.bloco-tempo.com-boneco .tempo-linha { flex-wrap: wrap; row-gap: 4px; }
+.bloco-tempo.com-boneco .tempo-desc { flex-basis: 100%; }
+.bloco-tempo.com-boneco .tempo-dia { font-size: 0.8rem; }
+.bloco-tempo.com-boneco .tempo-mm, .bloco-tempo.com-boneco .tempo-chuva { display: block; text-wrap: balance; }
+.bloco-tempo.com-boneco .tempo-chuva::first-letter { text-transform: uppercase; }
+.boneco-tempo { position: absolute; right: 8px; bottom: 0; height: 148px; }
+/* celular e tablet: a lateral ocupa a largura toda e sobra espaço, então ele cresce um pouco */
+@media (max-width: 900px) {
+  .bloco-tempo.com-boneco { padding-right: 136px; min-height: 217px; }
+  .boneco-tempo { right: 10px; height: 166px; }
+}
+/* celular estreito (menos de 360 px): ele encolhe pra previsão do dia caber numa linha (a linha mais comprida,
+   "Hoje: mín. 20° · máx. 30°", mede 161 px na letra normal e 149 px na menor) */
+@media (max-width: 359px) {
+  .bloco-tempo.com-boneco { padding-right: 104px; min-height: 176px; }
+  .bloco-tempo.com-boneco .tempo-dia { font-size: 0.74rem; }
+  .boneco-tempo { right: 6px; height: 126px; }
+}
+
 /* página não encontrada */
 .materia-404 { display: flex; align-items: center; gap: 28px; padding-top: 48px; padding-bottom: 64px; }
 .materia-404 .materia { flex: 1; min-width: 0; }
