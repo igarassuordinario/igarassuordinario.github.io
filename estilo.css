@@ -412,3 +412,48 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
   .busca .pagefind-ui__results-area { order: 1; width: 100%; min-width: 0; margin-top: 0; }
   .busca .pagefind-ui__filter-panel { order: 2; width: 100%; min-width: 0; }
 }
+
+/* ---------- Boneco do Bruno (personagem da página) ----------
+   Desenhos em public/boneco/ (gerados por insercoes/boneco-poses.cjs). É enfeite da marca:
+   o código (paginas.ts) nunca põe o boneco em Segurança nem em notícia pesada, e ele só aparece
+   com "personagem": true em config.json > site. */
+.boneco { display: block; width: auto; height: auto; max-width: none; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+
+/* início: ele espia por cima do card da manchete, com os dedos na borda */
+.manchete.com-boneco { position: relative; }
+.abertura .manchete.com-boneco { margin-top: 72px; }
+.boneco-espia { position: absolute; right: 30px; bottom: calc(100% - 12px); width: 156px; }
+
+/* capas das páginas fixas: busto encostado na borda de baixo da capa */
+.materia-capa.com-boneco .largura { position: relative; }
+.boneco-capa { position: absolute; right: 20px; bottom: -36px; height: 210px; }
+
+/* bloco do WhatsApp na lateral: ele fica atrás do botão, com o celular na mão */
+.bloco-cabeca { display: flex; align-items: flex-end; gap: 10px; }
+.bloco-cabeca > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.boneco-zap { flex: none; width: 82px; margin: 0 6px -34px 0; }
+.bloco-verde.com-boneco .botao { position: relative; z-index: 1; }
+
+/* página não encontrada */
+.materia-404 { display: flex; align-items: center; gap: 28px; padding-top: 48px; padding-bottom: 64px; }
+.materia-404 .materia { flex: 1; min-width: 0; }
+.boneco-404 { flex: none; height: 240px; }
+
+/* assinatura da matéria */
+.boneco-assina { display: inline-block; width: 34px; height: 34px; margin-right: 8px; vertical-align: middle; border-radius: 50%; box-shadow: 0 0 0 2px var(--branco); }
+
+@media (max-width: 1000px) { .boneco-capa { height: 140px; } }
+@media (max-width: 900px) {
+  .abertura .manchete.com-boneco { margin-top: 18px; }
+  .boneco-espia { right: 18px; width: 112px; bottom: calc(100% - 9px); }
+}
+@media (max-width: 720px) {
+  .boneco-capa { height: 100px; }
+  .materia-capa.com-boneco .capa-frase { padding-right: 96px; min-height: 66px; }
+}
+@media (max-width: 560px) {
+  .boneco-capa { right: 16px; }
+  .materia-404.com-boneco { gap: 14px; }
+  .materia-404.com-boneco h1 { font-size: 1.4rem; }
+  .boneco-404 { height: 170px; }
+}
