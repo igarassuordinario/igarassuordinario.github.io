@@ -131,9 +131,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Marca-texto dos títulos: a faixa amarela fica atrás da metade de baixo da palavra, com a mesma folga nas duas pontas.
    Quando a palavra quebra de linha, cada pedaço ganha a sua faixa e a sua folga (box-decoration-break), sem a faixa
    terminar rente à letra nem sobrar pra fora do texto. As letras ficam sempre por cima da faixa. */
-:root { --marca-texto: linear-gradient(transparent 58%, var(--amarelo) 58%, var(--amarelo) 94%, transparent 94%); }
+/* A faixa é uma imagem de uma cor só (amarelo), com tamanho e posição: 36% da altura da linha, na parte de baixo.
+   Não usa mais "transparent" dentro do degradê: alguns navegadores e leitores de tela pintavam esse trecho de preto e
+   a palavra sumia num retângulo escuro (visto em tela estreita, 29/12/2026). Sem imagem, a palavra fica só no texto. */
+:root { --marca-texto: linear-gradient(var(--amarelo), var(--amarelo)) no-repeat 0 90% / 100% 36%; }
 .titulo-secao .chave, .sugira-ok .chave, .espalha-titulo .chave, .materia-texto h2 .chave, .materia-404 .chave {
-  padding: 0 .16em; -webkit-box-decoration-break: clone; box-decoration-break: clone; position: relative; z-index: 0; }
+  background-color: transparent; padding: 0 .16em; -webkit-box-decoration-break: clone; box-decoration-break: clone; position: relative; z-index: 0; }
 .vazio { color: var(--texto-suave); }
 
 .item-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 0.78rem; color: var(--texto-suave); font-weight: 700; }
@@ -257,7 +260,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 560px) { .galeria { padding: 16px; margin: 0 -4px; } }
 
 .link-curto { font-size: 0.88rem; font-weight: 700; color: var(--texto-suave); }
-.link-curto a { font-weight: 900; color: var(--verde-escuro); background: linear-gradient(transparent 60%, var(--amarelo) 60%); text-decoration: none; padding: 0 2px; }
+.link-curto a { font-weight: 900; color: var(--verde-escuro); background: linear-gradient(var(--amarelo), var(--amarelo)) no-repeat 0 100% / 100% 40%; text-decoration: none; padding: 0 2px; }
 
 /* ---------- Rodapé ---------- */
 .rodape-linha { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; padding-top: 40px; padding-bottom: 12px; }
