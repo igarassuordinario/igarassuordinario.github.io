@@ -29,7 +29,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fontes/montserrat-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/estilo.css?v=33da2310">
+<link rel="stylesheet" href="/estilo.css?v=260a4ff1">
 <link rel="alternate" type="application/rss+xml" title="Igarassu Ordinário" href="/feed.xml">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cidade: notícias de Igarassu","url":"https://igarassuordinario.com.br/categoria/cidade/","inLanguage":"pt-BR","about":{"@type":"City","name":"Igarassu","sameAs":"https://pt.wikipedia.org/wiki/Igarassu","containedInPlace":{"@type":"State","name":"Pernambuco","containedInPlace":{"@type":"Country","name":"Brasil"}}},"publisher":{"@id":"https://igarassuordinario.com.br/#organizacao"}}</script>
 <!-- Meta Pixel Code -->
@@ -64,6 +64,7 @@ src="https://www.facebook.com/tr?id=1327932479490670&ev=PageView&noscript=1"
       <a href="/anuncie/">Anuncie</a>
     </nav>
     <a class="topo-busca" href="/busca/" aria-label="Buscar no site"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+    <span class="vaga-libras" aria-hidden="true"></span>
     <a class="botao botao-pequeno botao-amarelo" href="https://www.instagram.com/igarassuordinarioo/" target="_blank" rel="noopener">Instagram</a>
   </div>
 </header>
@@ -620,6 +621,12 @@ function aberto(){var s=sombra(),w=s&&s.querySelector('.widget-radius');if(!w)re
 function confere(){var a=aberto();b.hidden=!a;if(a&&document.body.lastElementChild!==b)document.body.appendChild(b);}
 /* O VLibras captura todo clique da página para traduzir; este ouvinte chega antes dele. */
 window.addEventListener('click',function(ev){if(!b.contains(ev.target))return;ev.preventDefault();ev.stopImmediatePropagation();var s=sombra(),x=s&&[].slice.call(s.querySelectorAll('button[aria-label="Fechar"]')).filter(function(e){return e.offsetParent!==null;})[0];if(x)x.click();else{var r=document.getElementById('vlibras-app-root');if(r)r.setAttribute('data-active','false');}b.hidden=true;},true);
-setInterval(confere,700);});</script>
+/* Botão do VLibras: sai do meio da tela (onde cobria o fim das linhas) e vai pra vaga do topo. Só a posição muda. */
+function lugar(){var v=document.querySelector('.vaga-libras'),w=document.getElementById('vlibras-access-wrapper'),s=w&&w.shadowRoot;if(!v||!s||!s.getElementById('vlibras-access'))return;
+var q=v.getBoundingClientRect();if(!q.width)return;var e=s.getElementById('io-lugar');if(!e){e=document.createElement('style');e.id='io-lugar';s.appendChild(e);}
+var t=Math.round(q.width),c='#vlibras-access{top:'+Math.round(q.top)+'px!important;left:'+Math.round(q.left)+'px!important;right:auto!important;width:'+t+'px!important;height:'+t+'px!important;transition:none!important}#vlibras-popup{display:none!important}#vlibras-button{width:'+t+'px!important;height:'+t+'px!important}#vlibras-button img{display:block;width:100%;height:100%}';
+if(e.textContent!==c)e.textContent=c;}
+window.addEventListener('resize',lugar);window.addEventListener('scroll',lugar,{passive:true});
+setInterval(function(){confere();lugar();},700);lugar();});</script>
 </body>
 </html>
