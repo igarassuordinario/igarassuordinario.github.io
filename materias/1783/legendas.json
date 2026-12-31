@@ -1,0 +1,22 @@
+{
+  "selo": "Trânsito",
+  "titulo": "A véspera na *estrada*",
+  "fotos": [
+    {
+      "arquivo": "itamaraca-praca-do-pilar.jpg",
+      "alt": "Rua de comércio cheia de carros parados em fila, com motos entre eles, postes e fios, e uma roda-gigante ao fundo, em dia de sol.",
+      "legenda": "Praça do Pilar, na Ilha de Itamaracá, com trânsito lento nesta quinta (31). (Imagem: Portal Itamaracá)"
+    },
+    {
+      "arquivo": "br-101-matinha-abreu-e-lima.jpg",
+      "alt": "Carros, uma Kombi e ônibus parados em fila numa rodovia larga, com uma placa de 50 km/h em primeiro plano e árvores ao fundo, em dia de sol.",
+      "legenda": "BR-101 na Matinha, em Abreu e Lima, na tarde desta quinta (31). (Imagem: Caetés 1 Informado)"
+    },
+    {
+      "arquivo": "ponta-de-pedras-goiana.jpg",
+      "alt": "Estrada em curva no fim da tarde, com uma fila comprida de carros parados na pista da direita e mato na beira.",
+      "legenda": "Fila de carros na chegada à praia de Ponta de Pedras, em Goiana, no fim da tarde desta quinta (31). (Imagem: @lbstore21_)"
+    }
+  ],
+  "credito": "Imagens tiradas de vídeos do Portal Itamaracá (1), do Caetés 1 Informado (2) e de seguidor, @lbstore21_ (3)."
+}
