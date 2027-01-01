@@ -400,6 +400,11 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
   .topo-busca { width: 32px; height: 32px; }
   .topo .botao-pequeno { padding: 0 8px; font-size: 0.74rem; min-height: 34px; }
 }
+/* Letra do aparelho aumentada (01/01/2027): a marca e o botão do topo têm teto pela largura da tela, pra o botão do
+   Instagram não empurrar a página pro lado. Na letra normal os tamanhos são os mesmos de antes. */
+@media (max-width: 430px) { .logo-texto { font-size: min(0.98rem, 4.02vw); } .topo .botao-pequeno { font-size: min(0.85rem, 3.49vw); } }
+@media (max-width: 389px) { .logo-texto { font-size: min(0.9rem, 3.79vw); } .topo .botao-pequeno { font-size: min(0.85rem, 3.58vw); } }
+@media (max-width: 379px) { .logo-texto { font-size: min(0.8rem, 4vw); } .topo .botao-pequeno { font-size: min(0.74rem, 3.7vw); } }
 .libras-fechar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 2147483647; display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; min-height: 48px; border: 3px solid var(--branco); border-radius: 999px; background: var(--vermelho); color: var(--branco); font: inherit; font-size: 1rem; font-weight: 900; text-transform: uppercase; letter-spacing: .03em; box-shadow: 0 6px 18px rgba(0,0,0,.35); cursor: pointer; white-space: nowrap; }
 .libras-fechar[hidden] { display: none; }
 .libras-fechar span { font-size: 1.2rem; line-height: 1; }
@@ -565,7 +570,8 @@ a.selo:hover { filter: brightness(1.06); text-decoration: underline; }
 @media (max-width: 560px) {
   .boneco-capa { right: 16px; }
   .materia-404.com-boneco { gap: 14px; }
-  .materia-404.com-boneco h1 { font-size: 1.4rem; }
+  /* a letra acompanha a largura da tela: em 320 px "ENCONTRADA" passava 1 px da beira (01/01/2027) */
+  .materia-404.com-boneco h1 { font-size: min(1.4rem, 6.2vw); overflow-wrap: anywhere; }
   .boneco-404 { height: 170px; }
 }
 
