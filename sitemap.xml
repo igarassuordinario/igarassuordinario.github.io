@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://igarassuordinario.com.br/</loc><lastmod>2027-01-01</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-<url><loc>https://igarassuordinario.com.br/categoria/cidade/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://igarassuordinario.com.br/categoria/cidade/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/servico/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/cultura-e-eventos/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://igarassuordinario.com.br/categoria/historia/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -27,8 +27,11 @@
 <url><loc>https://igarassuordinario.com.br/privacidade/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://igarassuordinario.com.br/termos/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://igarassuordinario.com.br/resumo/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://igarassuordinario.com.br/materia/1824-caso-thays-novos-objetos-sao-encontrados-em-outro-trecho-das/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1785-caso-thays-policia-isola-canavial-e-volta-as-buscas-com/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://igarassuordinario.com.br/materia/1823-bombeiros-encontram-corpos-de-dois-homens-no-acude-de-botafogo/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1796-itapissuma-abre-a-festa-de-sao-goncalo-levada-e-no/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://igarassuordinario.com.br/materia/1821-paulista-solta-os-fogos-da-virada-sete-minutos-antes-da/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1731-iptu-2027-decreto-traz-o-valor-do-metro-quadrado-de/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1752-passagem-de-onibus-do-grande-recife-sobe-pra-r-5/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://igarassuordinario.com.br/materia/1783-vespera-de-ano-novo-tem-estrada-cheia-no-litoral-norte/</loc><lastmod>2026-12-31</lastmod></url>
